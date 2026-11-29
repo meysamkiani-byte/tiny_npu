@@ -1,0 +1,36 @@
+# Xilinx ISE generated files
+hardware/ise/*
+!hardware/ise/P2.xise
+
+# Python temporary files
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Generated MNIST dataset
+software/data/images.hex
+software/data/labels.hex
+
+# Legacy weight packing
+software/data/weights_packed.mem
+software/data/pack_weights.py
+
+# Runtime results
+software/python/fpga_gui_predictions.csv
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
+# Raw MNIST dataset
+model/datasets/
+
+# Temporary GUI results
+/fpga_gui_predictions.csv
+/software/python/data

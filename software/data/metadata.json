@@ -1,0 +1,62 @@
+{
+  "count": 100,
+  "qmax": 63,
+  "input_scale": 0.015625,
+  "layers": [
+    {
+      "layer": "conv1",
+      "input_scale": 0.015625,
+      "weight_scale": 0.015625,
+      "acc_scale": 0.000244140625,
+      "output_scale": 0.03125,
+      "shift": 7,
+      "weight_min": -51,
+      "weight_max": 29,
+      "bias_clipped": 0
+    },
+    {
+      "layer": "conv2",
+      "input_scale": 0.03125,
+      "weight_scale": 0.0078125,
+      "acc_scale": 0.000244140625,
+      "output_scale": 0.0625,
+      "shift": 8,
+      "weight_min": -57,
+      "weight_max": 40,
+      "bias_clipped": 0
+    },
+    {
+      "layer": "fc1",
+      "input_scale": 0.0625,
+      "weight_scale": 0.0078125,
+      "acc_scale": 0.00048828125,
+      "output_scale": 0.125,
+      "shift": 8,
+      "weight_min": -61,
+      "weight_max": 61,
+      "bias_clipped": 0
+    },
+    {
+      "layer": "fc2",
+      "input_scale": 0.125,
+      "weight_scale": 0.0078125,
+      "acc_scale": 0.0009765625,
+      "output_scale": 0.25,
+      "shift": 8,
+      "weight_min": -49,
+      "weight_max": 46,
+      "bias_clipped": 0
+    },
+    {
+      "layer": "fc3",
+      "input_scale": 0.25,
+      "weight_scale": 0.0078125,
+      "acc_scale": 0.001953125,
+      "output_scale": 0.25,
+      "shift": 7,
+      "weight_min": -50,
+      "weight_max": 41,
+      "bias_clipped": 0
+    }
+  ]
+}
