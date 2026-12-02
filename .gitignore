@@ -1,4 +1,4 @@
-# Xilinx ISE generated files
+﻿# Xilinx ISE generated files
 hardware/ise/*
 !hardware/ise/P2.xise
 
@@ -9,11 +9,8 @@ __pycache__/
 venv/
 
 # Generated MNIST dataset
-software/data/images.hex
-software/data/labels.hex
 
 # Legacy weight packing
-software/data/weights_packed.mem
 software/data/pack_weights.py
 
 # Runtime results
