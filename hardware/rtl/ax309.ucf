@@ -1,3 +1,4 @@
+# AX309 / Spartan-6: system clock, reset and UART
 NET "clk" LOC = "T8" | IOSTANDARD = LVCMOS33;
 NET "rst_n" LOC = "L3" | IOSTANDARD = LVCMOS33;
 NET "uart_rx" LOC = "C11" | IOSTANDARD = LVCMOS33;
@@ -5,6 +6,7 @@ NET "uart_tx" LOC = "D12" | IOSTANDARD = LVCMOS33;
 NET "clk" TNM_NET = "sys_clk";
 TIMESPEC "TS_sys_clk" = PERIOD "sys_clk" 20 ns HIGH 50%;
 
+# SDRAM clock and command pins
 NET "s_clk" LOC = "H4" | IOSTANDARD = LVCMOS33;
 NET "s_cke" LOC = "H2" | IOSTANDARD = LVCMOS33;
 NET "s_ncs" LOC = "G1" | IOSTANDARD = LVCMOS33;
@@ -15,6 +17,7 @@ NET "s_dqm<0>" LOC = "E2" | IOSTANDARD = LVCMOS33;
 NET "s_dqm<1>" LOC = "H1" | IOSTANDARD = LVCMOS33;
 NET "s_ba<0>" LOC = "G6" | IOSTANDARD = LVCMOS33;
 NET "s_ba<1>" LOC = "J6" | IOSTANDARD = LVCMOS33;
+# SDRAM row/column address bus
 NET "s_a<0>" LOC = "J3" | IOSTANDARD = LVCMOS33;
 NET "s_a<1>" LOC = "J4" | IOSTANDARD = LVCMOS33;
 NET "s_a<2>" LOC = "K3" | IOSTANDARD = LVCMOS33;
@@ -28,6 +31,7 @@ NET "s_a<9>" LOC = "K2" | IOSTANDARD = LVCMOS33;
 NET "s_a<10>" LOC = "K6" | IOSTANDARD = LVCMOS33;
 NET "s_a<11>" LOC = "K1" | IOSTANDARD = LVCMOS33;
 NET "s_a<12>" LOC = "J1" | IOSTANDARD = LVCMOS33;
+# Bidirectional SDRAM data bus
 NET "s_db<0>" LOC = "A3" | IOSTANDARD = LVCMOS33;
 NET "s_db<1>" LOC = "B3" | IOSTANDARD = LVCMOS33;
 NET "s_db<2>" LOC = "A2" | IOSTANDARD = LVCMOS33;

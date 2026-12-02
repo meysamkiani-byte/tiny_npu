@@ -1,1 +1,16 @@
-ISE 14.7: XC6SLX9 FTG256 -2, top uart_lenet_top. Add four .v files and ax309.ucf. Set BIASES_FILE and SHIFTS_FILE in uart_lenet_top.v to absolute paths to existing data files (forward slashes). No weights ROM file required by synthesis. Reset board after programming. Python: pip install pyserial; python test_fpga.py --port COM5 --data PATH_TO_EXISTING_DATA --count 10. Use original weights.mem (one byte per line), not packed. UART B0 + 61470 bytes, reply B1; A5 + 1024 image bytes, reply 5A + prediction + big endian cycle count. Upload acknowledgment is not readback verification. No RTL simulation or synthesis performed here. Single-word SDRAM controller reused unchanged.
+TinyNPU Studio — RTL build and host interface
+
+ISE 14.7: XC6SLX9 FTG256 -2; top uart_lenet_top.
+Add the four Verilog files and ax309.ucf. Bias and shift ROM paths
+are relative to hardware/ise by default. No weight ROM is needed.
+Reset the board before each new test.
+
+Host: pip install pyserial; run software/python/TinyNPU_Studio.py.
+Select software/data, the serial port and the image count.
+The GUI uses weights.mem (unpacked bytes), images.hex and labels.hex.
+UART: 115200 baud, 8N1. B0 + 61470 bytes -> B1.
+A5 + 1024 bytes -> 5A + class + 4-byte big-endian cycle count.
+B1 acknowledges upload completion; it is not readback verification.
+
+Cleanup validation: RTL lexical tokens and Python ASTs preserved.
+ISE synthesis, RTL simulation and physical board testing not repeated.
