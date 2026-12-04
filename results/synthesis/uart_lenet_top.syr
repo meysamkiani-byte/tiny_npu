@@ -4,13 +4,13 @@ Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
 
 
 Total REAL time to Xst completion: 0.00 secs
-Total CPU time to Xst completion: 0.09 secs
+Total CPU time to Xst completion: 0.18 secs
  
 --> Parameter xsthdpdir set to xst
 
 
 Total REAL time to Xst completion: 0.00 secs
-Total CPU time to Xst completion: 0.09 secs
+Total CPU time to Xst completion: 0.18 secs
  
 --> Reading design: uart_lenet_top.prj
 
@@ -121,37 +121,47 @@ Parsing module <uart_lenet_top>.
 =========================================================================
 
 Elaborating module <uart_lenet_top>.
-WARNING:HDLCompiler:413 - "E:\Project\Git\tiny_npu\hardware\rtl\uart_lenet_top.v" Line 13: Result of 32-bit expression is truncated to fit in 2-bit target.
+WARNING:HDLCompiler:413 - "E:\Project\Git\tiny_npu\hardware\rtl\uart_lenet_top.v" Line 35: Result of 32-bit expression is truncated to fit in 2-bit target.
 
 Elaborating module <sdram_ctrl>.
-WARNING:HDLCompiler:1127 - "E:\Project\Git\tiny_npu\hardware\rtl\uart_lenet_top.v" Line 39: Assignment to initialized ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "E:\Project\Git\tiny_npu\hardware\rtl\uart_lenet_top.v" Line 98: Assignment to initialized ignored, since the identifier is never used
 
-Elaborating module <lenet_top(BIASES_FILE="E:/Project/Git/tiny_npu/software/data/biases.mem",SHIFTS_FILE="E:/Project/Git/tiny_npu/software/data/shifts.mem")>.
-Reading initialization file \"E:/Project/Git/tiny_npu/software/data/biases.mem\".
-Reading initialization file \"E:/Project/Git/tiny_npu/software/data/shifts.mem\".
+Elaborating module <lenet_top(BIASES_FILE="../../software/data/biases.mem",SHIFTS_FILE="../../software/data/shifts.mem")>.
+Reading initialization file \"../../software/data/biases.mem\".
+Reading initialization file \"../../software/data/shifts.mem\".
 
-Elaborating module <os_array_raw>.
+Elaborating module <os_array_raw(ROWS=4,COLS=4)>.
 
 Elaborating module <os_pe_raw>.
 
 Elaborating module <feature_ram(DEPTH=1176,AW=11)>.
 
 Elaborating module <feature_ram(DEPTH=4704,AW=13)>.
-WARNING:HDLCompiler:413 - "E:\Project\Git\tiny_npu\hardware\rtl\lenet_top.v" Line 57: Result of 32-bit expression is truncated to fit in 10-bit target.
-WARNING:HDLCompiler:413 - "E:\Project\Git\tiny_npu\hardware\rtl\lenet_top.v" Line 69: Result of 15-bit expression is truncated to fit in 13-bit target.
-WARNING:HDLCompiler:413 - "E:\Project\Git\tiny_npu\hardware\rtl\lenet_top.v" Line 71: Result of 32-bit expression is truncated to fit in 13-bit target.
-WARNING:HDLCompiler:413 - "E:\Project\Git\tiny_npu\hardware\rtl\lenet_top.v" Line 72: Result of 32-bit expression is truncated to fit in 13-bit target.
-WARNING:HDLCompiler:413 - "E:\Project\Git\tiny_npu\hardware\rtl\lenet_top.v" Line 92: Result of 10-bit expression is truncated to fit in 9-bit target.
-WARNING:HDLCompiler:413 - "E:\Project\Git\tiny_npu\hardware\rtl\lenet_top.v" Line 96: Result of 11-bit expression is truncated to fit in 10-bit target.
-WARNING:HDLCompiler:413 - "E:\Project\Git\tiny_npu\hardware\rtl\lenet_top.v" Line 97: Result of 7-bit expression is truncated to fit in 6-bit target.
-WARNING:HDLCompiler:413 - "E:\Project\Git\tiny_npu\hardware\rtl\lenet_top.v" Line 98: Result of 7-bit expression is truncated to fit in 6-bit target.
-WARNING:HDLCompiler:413 - "E:\Project\Git\tiny_npu\hardware\rtl\lenet_top.v" Line 101: Result of 3-bit expression is truncated to fit in 2-bit target.
-WARNING:HDLCompiler:413 - "E:\Project\Git\tiny_npu\hardware\rtl\lenet_top.v" Line 102: Result of 9-bit expression is truncated to fit in 8-bit target.
-WARNING:HDLCompiler:413 - "E:\Project\Git\tiny_npu\hardware\rtl\lenet_top.v" Line 105: Result of 4-bit expression is truncated to fit in 3-bit target.
-WARNING:HDLCompiler:413 - "E:\Project\Git\tiny_npu\hardware\rtl\lenet_top.v" Line 108: Result of 4-bit expression is truncated to fit in 3-bit target.
-WARNING:HDLCompiler:413 - "E:\Project\Git\tiny_npu\hardware\rtl\lenet_top.v" Line 109: Result of 12-bit expression is truncated to fit in 11-bit target.
-WARNING:HDLCompiler:413 - "E:\Project\Git\tiny_npu\hardware\rtl\lenet_top.v" Line 111: Result of 5-bit expression is truncated to fit in 4-bit target.
-WARNING:HDLCompiler:1127 - "E:\Project\Git\tiny_npu\hardware\rtl\lenet_top.v" Line 79: Assignment to pooly ignored, since the identifier is never used
+WARNING:HDLCompiler:413 - "E:\Project\Git\tiny_npu\hardware\rtl\lenet_top.v" Line 84: Result of 32-bit expression is truncated to fit in 11-bit target.
+WARNING:HDLCompiler:413 - "E:\Project\Git\tiny_npu\hardware\rtl\lenet_top.v" Line 85: Result of 32-bit expression is truncated to fit in 11-bit target.
+WARNING:HDLCompiler:413 - "E:\Project\Git\tiny_npu\hardware\rtl\lenet_top.v" Line 88: Result of 32-bit expression is truncated to fit in 11-bit target.
+WARNING:HDLCompiler:413 - "E:\Project\Git\tiny_npu\hardware\rtl\lenet_top.v" Line 130: Result of 32-bit expression is truncated to fit in 13-bit target.
+WARNING:HDLCompiler:413 - "E:\Project\Git\tiny_npu\hardware\rtl\lenet_top.v" Line 131: Result of 32-bit expression is truncated to fit in 13-bit target.
+WARNING:HDLCompiler:413 - "E:\Project\Git\tiny_npu\hardware\rtl\lenet_top.v" Line 136: Result of 32-bit expression is truncated to fit in 13-bit target.
+WARNING:HDLCompiler:413 - "E:\Project\Git\tiny_npu\hardware\rtl\lenet_top.v" Line 137: Result of 32-bit expression is truncated to fit in 13-bit target.
+WARNING:HDLCompiler:413 - "E:\Project\Git\tiny_npu\hardware\rtl\lenet_top.v" Line 142: Result of 32-bit expression is truncated to fit in 13-bit target.
+WARNING:HDLCompiler:413 - "E:\Project\Git\tiny_npu\hardware\rtl\lenet_top.v" Line 148: Result of 32-bit expression is truncated to fit in 13-bit target.
+WARNING:HDLCompiler:413 - "E:\Project\Git\tiny_npu\hardware\rtl\lenet_top.v" Line 149: Result of 14-bit expression is truncated to fit in 13-bit target.
+WARNING:HDLCompiler:413 - "E:\Project\Git\tiny_npu\hardware\rtl\lenet_top.v" Line 266: Result of 11-bit expression is truncated to fit in 10-bit target.
+WARNING:HDLCompiler:413 - "E:\Project\Git\tiny_npu\hardware\rtl\lenet_top.v" Line 288: Result of 11-bit expression is truncated to fit in 10-bit target.
+WARNING:HDLCompiler:413 - "E:\Project\Git\tiny_npu\hardware\rtl\lenet_top.v" Line 293: Result of 7-bit expression is truncated to fit in 6-bit target.
+WARNING:HDLCompiler:413 - "E:\Project\Git\tiny_npu\hardware\rtl\lenet_top.v" Line 294: Result of 14-bit expression is truncated to fit in 13-bit target.
+WARNING:HDLCompiler:413 - "E:\Project\Git\tiny_npu\hardware\rtl\lenet_top.v" Line 298: Result of 7-bit expression is truncated to fit in 6-bit target.
+WARNING:HDLCompiler:413 - "E:\Project\Git\tiny_npu\hardware\rtl\lenet_top.v" Line 310: Result of 5-bit expression is truncated to fit in 4-bit target.
+WARNING:HDLCompiler:413 - "E:\Project\Git\tiny_npu\hardware\rtl\lenet_top.v" Line 325: Result of 9-bit expression is truncated to fit in 8-bit target.
+WARNING:HDLCompiler:413 - "E:\Project\Git\tiny_npu\hardware\rtl\lenet_top.v" Line 343: Result of 4-bit expression is truncated to fit in 3-bit target.
+WARNING:HDLCompiler:413 - "E:\Project\Git\tiny_npu\hardware\rtl\lenet_top.v" Line 352: Result of 4-bit expression is truncated to fit in 3-bit target.
+WARNING:HDLCompiler:413 - "E:\Project\Git\tiny_npu\hardware\rtl\lenet_top.v" Line 355: Result of 12-bit expression is truncated to fit in 11-bit target.
+WARNING:HDLCompiler:413 - "E:\Project\Git\tiny_npu\hardware\rtl\lenet_top.v" Line 358: Result of 15-bit expression is truncated to fit in 13-bit target.
+WARNING:HDLCompiler:413 - "E:\Project\Git\tiny_npu\hardware\rtl\lenet_top.v" Line 360: Result of 7-bit expression is truncated to fit in 6-bit target.
+WARNING:HDLCompiler:413 - "E:\Project\Git\tiny_npu\hardware\rtl\lenet_top.v" Line 361: Result of 14-bit expression is truncated to fit in 13-bit target.
+WARNING:HDLCompiler:413 - "E:\Project\Git\tiny_npu\hardware\rtl\lenet_top.v" Line 373: Result of 5-bit expression is truncated to fit in 4-bit target.
+WARNING:HDLCompiler:1127 - "E:\Project\Git\tiny_npu\hardware\rtl\lenet_top.v" Line 172: Assignment to pooly ignored, since the identifier is never used
 
 =========================================================================
 *                           HDL Synthesis                               *
@@ -159,9 +169,9 @@ WARNING:HDLCompiler:1127 - "E:\Project\Git\tiny_npu\hardware\rtl\lenet_top.v" Li
 
 Synthesizing Unit <uart_lenet_top>.
     Related source file is "E:\Project\Git\tiny_npu\hardware\rtl\uart_lenet_top.v".
-        BIASES_FILE = "E:/Project/Git/tiny_npu/software/data/biases.mem"
-        SHIFTS_FILE = "E:/Project/Git/tiny_npu/software/data/shifts.mem"
-INFO:Xst:3210 - "E:\Project\Git\tiny_npu\hardware\rtl\uart_lenet_top.v" line 39: Output port <initialized> of the instance <ram> is unconnected or connected to loadless signal.
+        BIASES_FILE = "../../software/data/biases.mem"
+        SHIFTS_FILE = "../../software/data/shifts.mem"
+INFO:Xst:3210 - "E:\Project\Git\tiny_npu\hardware\rtl\uart_lenet_top.v" line 98: Output port <initialized> of the instance <ram> is unconnected or connected to loadless signal.
     Found 1-bit register for signal <r2>.
     Found 1-bit register for signal <r1>.
     Found 10-bit register for signal <tx_shift>.
@@ -213,17 +223,17 @@ INFO:Xst:3210 - "E:\Project\Git\tiny_npu\hardware\rtl\uart_lenet_top.v" line 39:
     | Encoding           | auto                                           |
     | Implementation     | LUT                                            |
     -----------------------------------------------------------------------
-    Found 3-bit adder for signal <rb[2]_GND_1_o_add_9_OUT> created at line 14.
-    Found 9-bit adder for signal <rc[8]_GND_1_o_add_18_OUT> created at line 15.
-    Found 4-bit adder for signal <tb[3]_GND_1_o_add_35_OUT> created at line 22.
-    Found 9-bit adder for signal <tc[8]_GND_1_o_add_37_OUT> created at line 22.
-    Found 10-bit adder for signal <index[9]_GND_1_o_add_63_OUT> created at line 46.
-    Found 32-bit adder for signal <cycles[31]_GND_1_o_add_68_OUT> created at line 48.
-    Found 3-bit adder for signal <tx_index[2]_GND_1_o_add_79_OUT> created at line 54.
-    Found 15-bit adder for signal <upload_addr[14]_GND_1_o_add_88_OUT> created at line 58.
-    Found 9-bit 3-to-1 multiplexer for signal <rs[1]_rc[8]_wide_mux_21_OUT> created at line 11.
-    Found 2-bit 4-to-1 multiplexer for signal <rs[1]_rs[1]_wide_mux_23_OUT> created at line 11.
-    Found 8-bit 7-to-1 multiplexer for signal <tx_index[2]_GND_1_o_wide_mux_73_OUT> created at line 50.
+    Found 3-bit adder for signal <rb[2]_GND_1_o_add_9_OUT> created at line 41.
+    Found 9-bit adder for signal <rc[8]_GND_1_o_add_18_OUT> created at line 47.
+    Found 4-bit adder for signal <tb[3]_GND_1_o_add_35_OUT> created at line 76.
+    Found 9-bit adder for signal <tc[8]_GND_1_o_add_37_OUT> created at line 77.
+    Found 10-bit adder for signal <index[9]_GND_1_o_add_63_OUT> created at line 133.
+    Found 32-bit adder for signal <cycles[31]_GND_1_o_add_68_OUT> created at line 141.
+    Found 3-bit adder for signal <tx_index[2]_GND_1_o_add_79_OUT> created at line 165.
+    Found 15-bit adder for signal <upload_addr[14]_GND_1_o_add_88_OUT> created at line 184.
+    Found 9-bit 3-to-1 multiplexer for signal <rs[1]_rc[8]_wide_mux_21_OUT> created at line 27.
+    Found 2-bit 4-to-1 multiplexer for signal <rs[1]_rs[1]_wide_mux_23_OUT> created at line 27.
+    Found 8-bit 7-to-1 multiplexer for signal <tx_index[2]_GND_1_o_wide_mux_73_OUT> created at line 150.
     Summary:
 	inferred   8 Adder/Subtractor(s).
 	inferred 141 D-type flip-flop(s).
@@ -262,26 +272,26 @@ Synthesizing Unit <sdram_ctrl>.
     | Encoding           | auto                                           |
     | Implementation     | LUT                                            |
     -----------------------------------------------------------------------
-    Found 16-bit subtractor for signal <waitcnt[15]_GND_2_o_sub_10_OUT> created at line 15.
-    Found 9-bit adder for signal <refresh[8]_GND_2_o_add_6_OUT> created at line 14.
-    Found 1-bit tristate buffer for signal <s_db<15>> created at line 5
-    Found 1-bit tristate buffer for signal <s_db<14>> created at line 5
-    Found 1-bit tristate buffer for signal <s_db<13>> created at line 5
-    Found 1-bit tristate buffer for signal <s_db<12>> created at line 5
-    Found 1-bit tristate buffer for signal <s_db<11>> created at line 5
-    Found 1-bit tristate buffer for signal <s_db<10>> created at line 5
-    Found 1-bit tristate buffer for signal <s_db<9>> created at line 5
-    Found 1-bit tristate buffer for signal <s_db<8>> created at line 5
-    Found 1-bit tristate buffer for signal <s_db<7>> created at line 5
-    Found 1-bit tristate buffer for signal <s_db<6>> created at line 5
-    Found 1-bit tristate buffer for signal <s_db<5>> created at line 5
-    Found 1-bit tristate buffer for signal <s_db<4>> created at line 5
-    Found 1-bit tristate buffer for signal <s_db<3>> created at line 5
-    Found 1-bit tristate buffer for signal <s_db<2>> created at line 5
-    Found 1-bit tristate buffer for signal <s_db<1>> created at line 5
-    Found 1-bit tristate buffer for signal <s_db<0>> created at line 5
-    Found 9-bit comparator greater for signal <refresh[8]_PWR_3_o_LessThan_4_o> created at line 8
-    Found 9-bit comparator greater for signal <refresh[8]_PWR_3_o_LessThan_6_o> created at line 14
+    Found 16-bit subtractor for signal <waitcnt[15]_GND_2_o_sub_10_OUT> created at line 49.
+    Found 9-bit adder for signal <refresh[8]_GND_2_o_add_6_OUT> created at line 48.
+    Found 1-bit tristate buffer for signal <s_db<15>> created at line 11
+    Found 1-bit tristate buffer for signal <s_db<14>> created at line 11
+    Found 1-bit tristate buffer for signal <s_db<13>> created at line 11
+    Found 1-bit tristate buffer for signal <s_db<12>> created at line 11
+    Found 1-bit tristate buffer for signal <s_db<11>> created at line 11
+    Found 1-bit tristate buffer for signal <s_db<10>> created at line 11
+    Found 1-bit tristate buffer for signal <s_db<9>> created at line 11
+    Found 1-bit tristate buffer for signal <s_db<8>> created at line 11
+    Found 1-bit tristate buffer for signal <s_db<7>> created at line 11
+    Found 1-bit tristate buffer for signal <s_db<6>> created at line 11
+    Found 1-bit tristate buffer for signal <s_db<5>> created at line 11
+    Found 1-bit tristate buffer for signal <s_db<4>> created at line 11
+    Found 1-bit tristate buffer for signal <s_db<3>> created at line 11
+    Found 1-bit tristate buffer for signal <s_db<2>> created at line 11
+    Found 1-bit tristate buffer for signal <s_db<1>> created at line 11
+    Found 1-bit tristate buffer for signal <s_db<0>> created at line 11
+    Found 9-bit comparator greater for signal <refresh[8]_PWR_3_o_LessThan_4_o> created at line 21
+    Found 9-bit comparator greater for signal <refresh[8]_PWR_3_o_LessThan_6_o> created at line 48
     WARNING:Xst:2404 -  FFs/Latches <s_ncs<0:0>> (without init value) have a constant value of 0 in block <sdram_ctrl>.
     Summary:
 	inferred   2 Adder/Subtractor(s).
@@ -294,8 +304,8 @@ Unit <sdram_ctrl> synthesized.
 
 Synthesizing Unit <lenet_top>.
     Related source file is "E:\Project\Git\tiny_npu\hardware\rtl\lenet_top.v".
-        BIASES_FILE = "E:/Project/Git/tiny_npu/software/data/biases.mem"
-        SHIFTS_FILE = "E:/Project/Git/tiny_npu/software/data/shifts.mem"
+        BIASES_FILE = "../../software/data/biases.mem"
+        SHIFTS_FILE = "../../software/data/shifts.mem"
     Set property "ram_style = block" for signal <weights>.
 WARNING:Xst:2999 - Signal 'biases', unconnected in block 'lenet_top', is tied to its initial value.
 WARNING:Xst:2999 - Signal 'shifts', unconnected in block 'lenet_top', is tied to its initial value.
@@ -306,22 +316,30 @@ WARNING:Xst:3035 - Index value(s) does not match array range for signal <shifts>
     Found 16-bit register for signal <word1>.
     Found 1-bit register for signal <byte0>.
     Found 1-bit register for signal <byte1>.
-    Found 2-bit register for signal <wv>.
-    Found 2-bit register for signal <av>.
+    Found 1-bit register for signal <wv<3>>.
+    Found 1-bit register for signal <wv<2>>.
+    Found 1-bit register for signal <wv<1>>.
+    Found 1-bit register for signal <wv<0>>.
+    Found 1-bit register for signal <av<3>>.
+    Found 1-bit register for signal <av<2>>.
+    Found 1-bit register for signal <av<1>>.
+    Found 1-bit register for signal <av<0>>.
+    Found 16-bit register for signal <a_first>.
+    Found 16-bit register for signal <w_first>.
     Found 4-bit register for signal <state>.
     Found 1-bit register for signal <busy>.
     Found 1-bit register for signal <done>.
     Found 4-bit register for signal <prediction>.
     Found 3-bit register for signal <layer>.
     Found 1-bit register for signal <src>.
-    Found 9-bit register for signal <load_idx>.
+    Found 10-bit register for signal <load_idx>.
     Found 11-bit register for signal <pi>.
     Found 6-bit register for signal <poolx>.
     Found 13-bit register for signal <poolbase>.
     Found 8-bit register for signal <poolmax>.
     Found 8-bit register for signal <best>.
     Found 4-bit register for signal <j>.
-    Found 2-bit register for signal <s>.
+    Found 4-bit register for signal <s>.
     Found 10-bit register for signal <p>.
     Found 6-bit register for signal <px>.
     Found 13-bit register for signal <pbase>.
@@ -330,6 +348,8 @@ WARNING:Xst:3035 - Index value(s) does not match array range for signal <shifts>
     Found 13-bit register for signal <obase>.
     Found 10-bit register for signal <t>.
     Found 13-bit register for signal <kprev>.
+    Found 13-bit register for signal <kprev2>.
+    Found 13-bit register for signal <kprev3>.
     Found 6-bit register for signal <kx>.
     Found 13-bit register for signal <kbase>.
     Found 6-bit register for signal <ky>.
@@ -347,10 +367,10 @@ WARNING:Xst:3035 - Index value(s) does not match array range for signal <shifts>
     Found 16-bit register for signal <word0>.
     Found finite state machine <FSM_2> for signal <state>.
     -----------------------------------------------------------------------
-    | States             | 14                                             |
-    | Transitions        | 26                                             |
+    | States             | 15                                             |
+    | Transitions        | 27                                             |
     | Inputs             | 12                                             |
-    | Outputs            | 17                                             |
+    | Outputs            | 18                                             |
     | Clock              | clk (rising_edge)                              |
     | Reset              | rst (positive)                                 |
     | Reset type         | synchronous                                    |
@@ -358,99 +378,137 @@ WARNING:Xst:3035 - Index value(s) does not match array range for signal <shifts>
     | Encoding           | auto                                           |
     | Implementation     | LUT                                            |
     -----------------------------------------------------------------------
-    Found 11-bit subtractor for signal <GND_19_o_GND_19_o_sub_121_OUT> created at line 92.
-    Found 15-bit subtractor for signal <GND_19_o_GND_19_o_sub_169_OUT> created at line 101.
-    Found 12-bit subtractor for signal <GND_19_o_GND_19_o_sub_248_OUT> created at line 108.
-    Found 16-bit adder for signal <n0772[15:0]> created at line 11.
-    Found 9-bit adder for signal <n0692> created at line 57.
-    Found 11-bit adder for signal <n0777> created at line 57.
-    Found 11-bit adder for signal <n0696> created at line 63.
-    Found 13-bit adder for signal <pbase[12]_kbase[12]_add_51_OUT> created at line 69.
-    Found 14-bit adder for signal <n0785> created at line 69.
-    Found 14-bit adder for signal <n0458> created at line 69.
-    Found 10-bit adder for signal <p[9]_GND_19_o_add_54_OUT> created at line 70.
-    Found 8-bit adder for signal <f[7]_GND_19_o_add_56_OUT> created at line 70.
-    Found 32-bit adder for signal <n0797> created at line 71.
-    Found 32-bit adder for signal <n0800> created at line 71.
-    Found 32-bit adder for signal <n0464> created at line 71.
-    Found 8-bit adder for signal <n0806> created at line 71.
-    Found 8-bit adder for signal <bb[7]_GND_19_o_add_64_OUT> created at line 71.
-    Found 16-bit adder for signal <accum[63]_bb[7]_add_68_OUT> created at line 51.
-    Found 32-bit adder for signal <n0478> created at line 72.
-    Found 13-bit adder for signal <GND_19_o_GND_19_o_add_81_OUT> created at line 72.
-    Found 9-bit adder for signal <load_idx[8]_GND_19_o_add_122_OUT> created at line 92.
-    Found 11-bit adder for signal <_n0939> created at line 95.
-    Found 10-bit adder for signal <t[9]_GND_19_o_add_129_OUT> created at line 96.
-    Found 7-bit adder for signal <n0736> created at line 97.
-    Found 13-bit adder for signal <kbase[12]_GND_19_o_add_133_OUT> created at line 97.
-    Found 7-bit adder for signal <n0738> created at line 98.
-    Found 13-bit adder for signal <rowbase[12]_GND_19_o_add_138_OUT> created at line 98.
-    Found 13-bit adder for signal <channelbase[12]_GND_19_o_add_141_OUT> created at line 99.
-    Found 2-bit adder for signal <s[1]_GND_19_o_add_161_OUT> created at line 101.
-    Found 11-bit adder for signal <n0743> created at line 101.
-    Found 14-bit adder for signal <n0841[13:0]> created at line 101.
-    Found 32-bit adder for signal <n0528> created at line 101.
-    Found 7-bit adder for signal <n0746> created at line 101.
-    Found 13-bit adder for signal <pbase[12]_GND_19_o_add_171_OUT> created at line 101.
-    Found 9-bit adder for signal <n0751> created at line 102.
-    Found 3-bit adder for signal <layer[2]_GND_19_o_add_249_OUT> created at line 108.
-    Found 11-bit adder for signal <pi[10]_GND_19_o_add_250_OUT> created at line 109.
-    Found 14-bit adder for signal <n0869> created at line 109.
-    Found 14-bit adder for signal <n0601> created at line 109.
-    Found 7-bit adder for signal <n0762> created at line 109.
-    Found 13-bit adder for signal <poolbase[12]_GND_19_o_add_256_OUT> created at line 109.
-    Found 4-bit adder for signal <j[3]_GND_19_o_add_269_OUT> created at line 111.
-    Found 10-bit subtractor for signal <GND_19_o_GND_19_o_sub_26_OUT<9:0>> created at line 57.
-    Found 16-bit adder for signal <wbase[15]_GND_19_o_add_178_OUT> created at line 102.
-    Found 13-bit adder for signal <obase[12]_GND_19_o_add_180_OUT> created at line 102.
-    Found 112-bit shifter logical right for signal <n0465> created at line 71
-    Found 16-bit shifter arithmetic right for signal <accum[63]_layer[2]_shift_right_69_OUT> created at line 51
+    Found 7-bit subtractor for signal <GND_19_o_GND_19_o_sub_8_OUT> created at line 46.
+    Found 6-bit subtractor for signal <ow[5]_px[5]_sub_10_OUT> created at line 46.
+    Found 9-bit subtractor for signal <GND_19_o_GND_19_o_sub_12_OUT> created at line 47.
+    Found 11-bit subtractor for signal <GND_19_o_GND_19_o_sub_106_OUT> created at line 131.
+    Found 11-bit subtractor for signal <GND_19_o_GND_19_o_sub_113_OUT> created at line 136.
+    Found 11-bit subtractor for signal <GND_19_o_GND_19_o_sub_120_OUT> created at line 137.
+    Found 12-bit subtractor for signal <GND_19_o_GND_19_o_sub_194_OUT> created at line 264.
+    Found 12-bit subtractor for signal <GND_19_o_GND_19_o_sub_321_OUT> created at line 351.
+    Found 16-bit adder for signal <n0910[15:0]> created at line 10.
+    Found 9-bit adder for signal <n0807> created at line 84.
+    Found 12-bit adder for signal <n0915> created at line 84.
+    Found 9-bit adder for signal <n0812> created at line 85.
+    Found 13-bit adder for signal <n0920> created at line 85.
+    Found 9-bit adder for signal <n0817> created at line 88.
+    Found 11-bit adder for signal <n0925[10:0]> created at line 88.
+    Found 14-bit adder for signal <n0928[13:0]> created at line 130.
+    Found 14-bit adder for signal <n0930[13:0]> created at line 131.
+    Found 15-bit adder for signal <n0933[14:0]> created at line 131.
+    Found 14-bit adder for signal <n0935[13:0]> created at line 136.
+    Found 15-bit adder for signal <n0938[14:0]> created at line 136.
+    Found 14-bit adder for signal <n0940[13:0]> created at line 137.
+    Found 15-bit adder for signal <n0943[14:0]> created at line 137.
+    Found 8-bit adder for signal <f[7]_GND_19_o_add_126_OUT> created at line 141.
+    Found 32-bit adder for signal <n0951> created at line 142.
+    Found 32-bit adder for signal <n0953> created at line 142.
+    Found 32-bit adder for signal <n0956> created at line 142.
+    Found 32-bit adder for signal <n0565> created at line 142.
+    Found 8-bit adder for signal <n0962> created at line 143.
+    Found 8-bit adder for signal <bb[7]_GND_19_o_add_136_OUT> created at line 143.
+    Found 16-bit adder for signal <accum[255]_bb[7]_add_140_OUT> created at line 65.
+    Found 32-bit adder for signal <n0579> created at line 148.
+    Found 13-bit adder for signal <GND_19_o_GND_19_o_add_153_OUT> created at line 149.
+    Found 10-bit adder for signal <load_idx[9]_GND_19_o_add_195_OUT> created at line 266.
+    Found 11-bit adder for signal <_n1105> created at line 284.
+    Found 10-bit adder for signal <t[9]_GND_19_o_add_202_OUT> created at line 288.
+    Found 7-bit adder for signal <n0877> created at line 293.
+    Found 13-bit adder for signal <kbase[12]_GND_19_o_add_206_OUT> created at line 294.
+    Found 7-bit adder for signal <n0879> created at line 297.
+    Found 13-bit adder for signal <rowbase[12]_GND_19_o_add_211_OUT> created at line 300.
+    Found 13-bit adder for signal <channelbase[12]_GND_19_o_add_214_OUT> created at line 305.
+    Found 4-bit adder for signal <s[3]_GND_19_o_add_236_OUT> created at line 310.
+    Found 10-bit adder for signal <p[9]_GND_19_o_add_237_OUT> created at line 311.
+    Found 6-bit adder for signal <px[5]_GND_19_o_add_245_OUT> created at line 317.
+    Found 13-bit adder for signal <pbase[12]_GND_19_o_add_246_OUT> created at line 318.
+    Found 9-bit adder for signal <n0891> created at line 321.
+    Found 16-bit adder for signal <wbase[15]_GND_19_o_add_252_OUT> created at line 326.
+    Found 13-bit adder for signal <obase[12]_GND_19_o_add_253_OUT> created at line 327.
+    Found 3-bit adder for signal <layer[2]_GND_19_o_add_322_OUT> created at line 352.
+    Found 11-bit adder for signal <pi[10]_GND_19_o_add_323_OUT> created at line 355.
+    Found 14-bit adder for signal <n1023> created at line 358.
+    Found 14-bit adder for signal <n0702> created at line 358.
+    Found 7-bit adder for signal <n0900> created at line 360.
+    Found 13-bit adder for signal <poolbase[12]_GND_19_o_add_329_OUT> created at line 361.
+    Found 4-bit adder for signal <j[3]_GND_19_o_add_342_OUT> created at line 373.
+    Found 11-bit subtractor for signal <GND_19_o_GND_19_o_sub_32_OUT<10:0>> created at line 84.
+    Found 11-bit subtractor for signal <GND_19_o_GND_19_o_sub_41_OUT<10:0>> created at line 85.
+    Found 11-bit subtractor for signal <GND_19_o_GND_19_o_sub_52_OUT<10:0>> created at line 88.
+    Found 13-bit subtractor for signal <_n1141> created at line 315.
+    Found 13-bit adder for signal <_n1142> created at line 315.
+    Found 13-bit adder for signal <pbase[12]_GND_19_o_add_244_OUT> created at line 315.
+    Found 2x10-bit multiplier for signal <PWR_5_o_nk[9]_MuLt_38_OUT> created at line 85.
+    Found 496-bit shifter logical right for signal <n0566> created at line 143
+    Found 16-bit shifter arithmetic right for signal <accum[255]_layer[2]_shift_right_141_OUT> created at line 66
 WARNING:Xst:3035 - Index value(s) does not match array range for signal <weights>, simulation mismatch.
-    Found 400x16-bit dual-port RAM <Mram_weights> for signal <weights>.
-    Found 8-bit comparator greater for signal <pd0[7]_pd1[7]_LessThan_12_o> created at line 45
-    Found 10-bit comparator greater for signal <t[9]_nk[9]_LessThan_18_o> created at line 57
-    Found 8-bit comparator greater for signal <f[7]_oc[7]_LessThan_19_o> created at line 57
-    Found 10-bit comparator lessequal for signal <n0024> created at line 57
-    Found 9-bit comparator greater for signal <BUS_0003_GND_19_o_LessThan_24_o> created at line 57
-    Found 10-bit comparator greater for signal <p[9]_np[9]_LessThan_39_o> created at line 63
-    Found 11-bit comparator greater for signal <BUS_0006_GND_19_o_LessThan_43_o> created at line 63
-    Found 10-bit comparator greater for signal <p[9]_np[9]_LessThan_56_o> created at line 70
-    Found 8-bit comparator greater for signal <f[7]_oc[7]_LessThan_58_o> created at line 70
-    Found 32-bit comparator greater for signal <GND_19_o_accum[63]_LessThan_71_o> created at line 51
-    Found 32-bit comparator greater for signal <accum[63]_GND_19_o_LessThan_72_o> created at line 51
-    Found 32-bit comparator greater for signal <PWR_5_o_accum[63]_LessThan_73_o> created at line 51
-    Found 8-bit comparator greater for signal <poolmax[7]_pairmax[7]_LessThan_83_o> created at line 73
-    Found 32-bit comparator equal for signal <GND_19_o_GND_19_o_equal_122_o> created at line 92
-    Found 7-bit comparator greater for signal <BUS_0157_GND_19_o_LessThan_132_o> created at line 97
-    Found 7-bit comparator greater for signal <BUS_0160_GND_19_o_LessThan_136_o> created at line 98
-    Found 11-bit comparator greater for signal <BUS_0168_GND_19_o_LessThan_164_o> created at line 101
-    Found 7-bit comparator lessequal for signal <n0170> created at line 101
-    Found 9-bit comparator greater for signal <BUS_0175_GND_19_o_LessThan_176_o> created at line 102
-    Found 3-bit comparator greater for signal <layer[2]_GND_19_o_LessThan_182_o> created at line 103
-    Found 32-bit comparator equal for signal <GND_19_o_GND_19_o_equal_249_o> created at line 108
-    Found 7-bit comparator lessequal for signal <n0255> created at line 109
-    Found 8-bit comparator greater for signal <pd0[7]_best[7]_LessThan_266_o> created at line 111
-    Found 11-bit comparator equal for signal <GND_19_o_GND_19_o_equal_129_o> created at line 95
+    Found 800x16-bit dual-port RAM <Mram_weights> for signal <weights>.
+    Found 32-bit comparator lessequal for signal <n0009> created at line 46
+    Found 32-bit comparator lessequal for signal <n0014> created at line 47
+    Found 8-bit comparator greater for signal <pd0[7]_pd1[7]_LessThan_19_o> created at line 54
+    Found 9-bit comparator greater for signal <BUS_0003_GND_19_o_LessThan_30_o> created at line 84
+    Found 9-bit comparator greater for signal <BUS_0005_GND_19_o_LessThan_38_o> created at line 85
+    Found 8-bit comparator greater for signal <f[7]_oc[7]_LessThan_44_o> created at line 87
+    Found 9-bit comparator greater for signal <BUS_0007_GND_19_o_LessThan_50_o> created at line 88
+    Found 3-bit comparator greater for signal <GND_19_o_tile_rows[2]_LessThan_72_o> created at line 102
+    Found 10-bit comparator greater for signal <t[9]_nk[9]_LessThan_102_o> created at line 130
+    Found 10-bit comparator lessequal for signal <n0089> created at line 131
+    Found 32-bit comparator greater for signal <GND_19_o_GND_19_o_LessThan_107_o> created at line 131
+    Found 3-bit comparator greater for signal <GND_19_o_tile_rows[2]_LessThan_108_o> created at line 131
+    Found 10-bit comparator lessequal for signal <n0100> created at line 136
+    Found 32-bit comparator greater for signal <GND_19_o_GND_19_o_LessThan_114_o> created at line 136
+    Found 3-bit comparator greater for signal <GND_19_o_tile_rows[2]_LessThan_115_o> created at line 136
+    Found 10-bit comparator lessequal for signal <n0110> created at line 137
+    Found 32-bit comparator greater for signal <GND_19_o_GND_19_o_LessThan_121_o> created at line 137
+    Found 3-bit comparator greater for signal <GND_19_o_tile_rows[2]_LessThan_122_o> created at line 137
+    Found 3-bit comparator greater for signal <GND_19_o_tile_rows[2]_LessThan_126_o> created at line 141
+    Found 8-bit comparator greater for signal <f[7]_oc[7]_LessThan_128_o> created at line 141
+    Found 32-bit comparator greater for signal <GND_19_o_accum[255]_LessThan_143_o> created at line 67
+    Found 32-bit comparator greater for signal <accum[255]_GND_19_o_LessThan_144_o> created at line 68
+    Found 32-bit comparator greater for signal <PWR_5_o_accum[255]_LessThan_145_o> created at line 69
+    Found 8-bit comparator greater for signal <poolmax[7]_pairmax[7]_LessThan_155_o> created at line 155
+    Found 32-bit comparator equal for signal <GND_19_o_GND_19_o_equal_195_o> created at line 264
+    Found 7-bit comparator greater for signal <BUS_0166_GND_19_o_LessThan_205_o> created at line 292
+    Found 7-bit comparator greater for signal <BUS_0169_GND_19_o_LessThan_209_o> created at line 297
+    Found 10-bit comparator greater for signal <p[9]_np[9]_LessThan_239_o> created at line 311
+    Found 6-bit comparator lessequal for signal <n0238> created at line 313
+    Found 9-bit comparator greater for signal <BUS_0184_GND_19_o_LessThan_251_o> created at line 321
+    Found 3-bit comparator greater for signal <layer[2]_GND_19_o_LessThan_255_o> created at line 330
+    Found 32-bit comparator equal for signal <GND_19_o_GND_19_o_equal_322_o> created at line 351
+    Found 7-bit comparator lessequal for signal <n0321> created at line 356
+    Found 8-bit comparator greater for signal <pd0[7]_best[7]_LessThan_339_o> created at line 367
+    Found 11-bit comparator equal for signal <GND_19_o_GND_19_o_equal_202_o> created at line 284
     Summary:
 	inferred   4 RAM(s).
-	inferred  45 Adder/Subtractor(s).
-	inferred 325 D-type flip-flop(s).
-	inferred  24 Comparator(s).
-	inferred  76 Multiplexer(s).
+	inferred   1 Multiplier(s).
+	inferred  58 Adder/Subtractor(s).
+	inferred 390 D-type flip-flop(s).
+	inferred  35 Comparator(s).
+	inferred  92 Multiplexer(s).
 	inferred   2 Combinational logic shifter(s).
 	inferred   1 Finite State Machine(s).
 Unit <lenet_top> synthesized.
 
 Synthesizing Unit <os_array_raw>.
     Related source file is "E:\Project\Git\tiny_npu\hardware\rtl\os_array_raw.v".
-INFO:Xst:3210 - "E:\Project\Git\tiny_npu\hardware\rtl\os_array_raw.v" line 17: Output port <ao> of the instance <GEN_ROW[0].GEN_COL[1].pe_inst> is unconnected or connected to loadless signal.
-INFO:Xst:3210 - "E:\Project\Git\tiny_npu\hardware\rtl\os_array_raw.v" line 17: Output port <avo> of the instance <GEN_ROW[0].GEN_COL[1].pe_inst> is unconnected or connected to loadless signal.
-INFO:Xst:3210 - "E:\Project\Git\tiny_npu\hardware\rtl\os_array_raw.v" line 17: Output port <wo> of the instance <GEN_ROW[1].GEN_COL[0].pe_inst> is unconnected or connected to loadless signal.
-INFO:Xst:3210 - "E:\Project\Git\tiny_npu\hardware\rtl\os_array_raw.v" line 17: Output port <wvo> of the instance <GEN_ROW[1].GEN_COL[0].pe_inst> is unconnected or connected to loadless signal.
-INFO:Xst:3210 - "E:\Project\Git\tiny_npu\hardware\rtl\os_array_raw.v" line 17: Output port <ao> of the instance <GEN_ROW[1].GEN_COL[1].pe_inst> is unconnected or connected to loadless signal.
-INFO:Xst:3210 - "E:\Project\Git\tiny_npu\hardware\rtl\os_array_raw.v" line 17: Output port <wo> of the instance <GEN_ROW[1].GEN_COL[1].pe_inst> is unconnected or connected to loadless signal.
-INFO:Xst:3210 - "E:\Project\Git\tiny_npu\hardware\rtl\os_array_raw.v" line 17: Output port <avo> of the instance <GEN_ROW[1].GEN_COL[1].pe_inst> is unconnected or connected to loadless signal.
-INFO:Xst:3210 - "E:\Project\Git\tiny_npu\hardware\rtl\os_array_raw.v" line 17: Output port <wvo> of the instance <GEN_ROW[1].GEN_COL[1].pe_inst> is unconnected or connected to loadless signal.
+        ROWS = 4
+        COLS = 4
+INFO:Xst:3210 - "E:\Project\Git\tiny_npu\hardware\rtl\os_array_raw.v" line 65: Output port <ao> of the instance <GEN_ROW[0].GEN_COL[3].pe_inst> is unconnected or connected to loadless signal.
+INFO:Xst:3210 - "E:\Project\Git\tiny_npu\hardware\rtl\os_array_raw.v" line 65: Output port <avo> of the instance <GEN_ROW[0].GEN_COL[3].pe_inst> is unconnected or connected to loadless signal.
+INFO:Xst:3210 - "E:\Project\Git\tiny_npu\hardware\rtl\os_array_raw.v" line 65: Output port <ao> of the instance <GEN_ROW[1].GEN_COL[3].pe_inst> is unconnected or connected to loadless signal.
+INFO:Xst:3210 - "E:\Project\Git\tiny_npu\hardware\rtl\os_array_raw.v" line 65: Output port <avo> of the instance <GEN_ROW[1].GEN_COL[3].pe_inst> is unconnected or connected to loadless signal.
+INFO:Xst:3210 - "E:\Project\Git\tiny_npu\hardware\rtl\os_array_raw.v" line 65: Output port <ao> of the instance <GEN_ROW[2].GEN_COL[3].pe_inst> is unconnected or connected to loadless signal.
+INFO:Xst:3210 - "E:\Project\Git\tiny_npu\hardware\rtl\os_array_raw.v" line 65: Output port <avo> of the instance <GEN_ROW[2].GEN_COL[3].pe_inst> is unconnected or connected to loadless signal.
+INFO:Xst:3210 - "E:\Project\Git\tiny_npu\hardware\rtl\os_array_raw.v" line 65: Output port <wo> of the instance <GEN_ROW[3].GEN_COL[0].pe_inst> is unconnected or connected to loadless signal.
+INFO:Xst:3210 - "E:\Project\Git\tiny_npu\hardware\rtl\os_array_raw.v" line 65: Output port <wvo> of the instance <GEN_ROW[3].GEN_COL[0].pe_inst> is unconnected or connected to loadless signal.
+INFO:Xst:3210 - "E:\Project\Git\tiny_npu\hardware\rtl\os_array_raw.v" line 65: Output port <wo> of the instance <GEN_ROW[3].GEN_COL[1].pe_inst> is unconnected or connected to loadless signal.
+INFO:Xst:3210 - "E:\Project\Git\tiny_npu\hardware\rtl\os_array_raw.v" line 65: Output port <wvo> of the instance <GEN_ROW[3].GEN_COL[1].pe_inst> is unconnected or connected to loadless signal.
+INFO:Xst:3210 - "E:\Project\Git\tiny_npu\hardware\rtl\os_array_raw.v" line 65: Output port <wo> of the instance <GEN_ROW[3].GEN_COL[2].pe_inst> is unconnected or connected to loadless signal.
+INFO:Xst:3210 - "E:\Project\Git\tiny_npu\hardware\rtl\os_array_raw.v" line 65: Output port <wvo> of the instance <GEN_ROW[3].GEN_COL[2].pe_inst> is unconnected or connected to loadless signal.
+INFO:Xst:3210 - "E:\Project\Git\tiny_npu\hardware\rtl\os_array_raw.v" line 65: Output port <ao> of the instance <GEN_ROW[3].GEN_COL[3].pe_inst> is unconnected or connected to loadless signal.
+INFO:Xst:3210 - "E:\Project\Git\tiny_npu\hardware\rtl\os_array_raw.v" line 65: Output port <wo> of the instance <GEN_ROW[3].GEN_COL[3].pe_inst> is unconnected or connected to loadless signal.
+INFO:Xst:3210 - "E:\Project\Git\tiny_npu\hardware\rtl\os_array_raw.v" line 65: Output port <avo> of the instance <GEN_ROW[3].GEN_COL[3].pe_inst> is unconnected or connected to loadless signal.
+INFO:Xst:3210 - "E:\Project\Git\tiny_npu\hardware\rtl\os_array_raw.v" line 65: Output port <wvo> of the instance <GEN_ROW[3].GEN_COL[3].pe_inst> is unconnected or connected to loadless signal.
     Summary:
 	no macro.
 Unit <os_array_raw> synthesized.
@@ -463,8 +521,8 @@ WARNING:Xst:37 - Detected unknown constraint/property "use_dsp". This constraint
     Found 1-bit register for signal <wvo>.
     Found 16-bit register for signal <acc>.
     Found 8-bit register for signal <ao>.
-    Found 16-bit adder for signal <acc[15]_product[15]_add_2_OUT> created at line 8.
-    Found 8x8-bit multiplier for signal <product> created at line 5.
+    Found 16-bit adder for signal <acc[15]_product[15]_add_2_OUT> created at line 31.
+    Found 8x8-bit multiplier for signal <product> created at line 13.
     Summary:
 	inferred   1 Multiplier(s).
 	inferred   1 Adder/Subtractor(s).
@@ -511,78 +569,83 @@ Macro Statistics
 # RAMs                                                 : 6
  1176x8-bit dual-port RAM                              : 1
  236x16-bit single-port Read Only RAM                  : 1
- 400x16-bit dual-port RAM                              : 2
  4704x8-bit dual-port RAM                              : 1
  5x5-bit single-port Read Only RAM                     : 1
-# Multipliers                                          : 4
- 8x8-bit multiplier                                    : 4
-# Adders/Subtractors                                   : 59
- 10-bit adder                                          : 3
- 10-bit subtractor                                     : 1
- 11-bit adder                                          : 5
- 11-bit subtractor                                     : 1
- 12-bit subtractor                                     : 1
- 13-bit adder                                          : 8
- 14-bit adder                                          : 5
- 15-bit adder                                          : 1
- 15-bit subtractor                                     : 1
- 16-bit adder                                          : 7
+ 800x16-bit dual-port RAM                              : 2
+# Multipliers                                          : 17
+ 10x2-bit multiplier                                   : 1
+ 8x8-bit multiplier                                    : 16
+# Adders/Subtractors                                   : 84
+ 10-bit adder                                          : 4
+ 11-bit adder                                          : 3
+ 11-bit subtractor                                     : 5
+ 12-bit adder                                          : 1
+ 12-bit subtractor                                     : 2
+ 13-bit adder                                          : 9
+ 13-bit subtractor                                     : 1
+ 14-bit adder                                          : 6
+ 15-bit adder                                          : 4
+ 16-bit adder                                          : 19
  16-bit subtractor                                     : 1
- 2-bit adder                                           : 1
  3-bit adder                                           : 3
  32-bit adder                                          : 6
- 4-bit adder                                           : 2
- 7-bit adder                                           : 4
+ 4-bit adder                                           : 3
+ 6-bit adder                                           : 1
+ 6-bit subtractor                                      : 1
+ 7-bit adder                                           : 3
+ 7-bit subtractor                                      : 1
  8-bit adder                                           : 3
- 9-bit adder                                           : 6
-# Registers                                            : 117
- 1-bit register                                        : 44
- 10-bit register                                       : 6
+ 9-bit adder                                           : 7
+ 9-bit subtractor                                      : 1
+# Registers                                            : 187
+ 1-bit register                                        : 76
+ 10-bit register                                       : 7
  11-bit register                                       : 3
- 13-bit register                                       : 8
+ 13-bit register                                       : 10
  15-bit register                                       : 1
- 16-bit register                                       : 11
- 2-bit register                                        : 5
+ 16-bit register                                       : 25
+ 2-bit register                                        : 2
  24-bit register                                       : 1
  3-bit register                                        : 3
  32-bit register                                       : 1
- 4-bit register                                        : 4
+ 4-bit register                                        : 5
  6-bit register                                        : 7
- 8-bit register                                        : 19
- 9-bit register                                        : 4
-# Comparators                                          : 26
- 10-bit comparator greater                             : 3
- 10-bit comparator lessequal                           : 1
+ 8-bit register                                        : 43
+ 9-bit register                                        : 3
+# Comparators                                          : 37
+ 10-bit comparator greater                             : 2
+ 10-bit comparator lessequal                           : 3
  11-bit comparator equal                               : 1
- 11-bit comparator greater                             : 2
- 3-bit comparator greater                              : 1
+ 3-bit comparator greater                              : 6
  32-bit comparator equal                               : 2
- 32-bit comparator greater                             : 3
+ 32-bit comparator greater                             : 6
+ 32-bit comparator lessequal                           : 2
+ 6-bit comparator lessequal                            : 1
  7-bit comparator greater                              : 2
- 7-bit comparator lessequal                            : 2
+ 7-bit comparator lessequal                            : 1
  8-bit comparator greater                              : 5
- 9-bit comparator greater                              : 4
-# Multiplexers                                         : 131
+ 9-bit comparator greater                              : 6
+# Multiplexers                                         : 147
  1-bit 2-to-1 multiplexer                              : 27
- 10-bit 2-to-1 multiplexer                             : 11
- 11-bit 2-to-1 multiplexer                             : 4
- 13-bit 2-to-1 multiplexer                             : 19
+ 10-bit 2-to-1 multiplexer                             : 10
+ 11-bit 2-to-1 multiplexer                             : 14
+ 13-bit 2-to-1 multiplexer                             : 21
  15-bit 2-to-1 multiplexer                             : 1
  16-bit 2-to-1 multiplexer                             : 5
- 2-bit 2-to-1 multiplexer                              : 7
+ 2-bit 2-to-1 multiplexer                              : 6
  2-bit 4-to-1 multiplexer                              : 1
  24-bit 2-to-1 multiplexer                             : 1
  3-bit 2-to-1 multiplexer                              : 4
- 32-bit 2-to-1 multiplexer                             : 3
- 4-bit 2-to-1 multiplexer                              : 3
- 6-bit 2-to-1 multiplexer                              : 14
+ 32-bit 2-to-1 multiplexer                             : 8
+ 4-bit 2-to-1 multiplexer                              : 4
+ 6-bit 2-to-1 multiplexer                              : 15
  8-bit 2-to-1 multiplexer                              : 19
  8-bit 7-to-1 multiplexer                              : 1
- 9-bit 2-to-1 multiplexer                              : 10
+ 9-bit 2-to-1 multiplexer                              : 9
  9-bit 3-to-1 multiplexer                              : 1
 # Logic shifters                                       : 2
- 112-bit shifter logical right                         : 1
  16-bit shifter arithmetic right                       : 1
+ 496-bit shifter logical right                         : 1
 # Tristates                                            : 16
  1-bit tristate buffer                                 : 16
 # FSMs                                                 : 3
@@ -672,7 +735,7 @@ INFO:Xst:3226 - The RAM <Mram_weights1> will be implemented as a BLOCK RAM, abso
     | ram_type           | Block                               |          |
     -----------------------------------------------------------------------
     | Port A                                                              |
-    |     aspect ratio   | 400-word x 16-bit                   |          |
+    |     aspect ratio   | 800-word x 16-bit                   |          |
     |     mode           | read-first                          |          |
     |     clkA           | connected to signal <clk>           | rise     |
     |     weA            | connected to internal node          | high     |
@@ -682,11 +745,11 @@ INFO:Xst:3226 - The RAM <Mram_weights1> will be implemented as a BLOCK RAM, abso
     | optimization       | speed                               |          |
     -----------------------------------------------------------------------
     | Port B                                                              |
-    |     aspect ratio   | 400-word x 16-bit                   |          |
+    |     aspect ratio   | 800-word x 16-bit                   |          |
     |     mode           | write-first                         |          |
     |     clkB           | connected to signal <clk>           | rise     |
     |     enB            | connected to internal node          | high     |
-    |     addrB          | connected to signal <wa1<9:1>>      |          |
+    |     addrB          | connected to signal <wa1<10:1>>     |          |
     |     doB            | connected to signal <word1>         |          |
     -----------------------------------------------------------------------
     | optimization       | speed                               |          |
@@ -696,7 +759,7 @@ INFO:Xst:3226 - The RAM <Mram_weights> will be implemented as a BLOCK RAM, absor
     | ram_type           | Block                               |          |
     -----------------------------------------------------------------------
     | Port A                                                              |
-    |     aspect ratio   | 400-word x 16-bit                   |          |
+    |     aspect ratio   | 800-word x 16-bit                   |          |
     |     mode           | read-first                          |          |
     |     clkA           | connected to signal <clk>           | rise     |
     |     weA            | connected to internal node          | high     |
@@ -706,15 +769,18 @@ INFO:Xst:3226 - The RAM <Mram_weights> will be implemented as a BLOCK RAM, absor
     | optimization       | speed                               |          |
     -----------------------------------------------------------------------
     | Port B                                                              |
-    |     aspect ratio   | 400-word x 16-bit                   |          |
+    |     aspect ratio   | 800-word x 16-bit                   |          |
     |     mode           | write-first                         |          |
     |     clkB           | connected to signal <clk>           | rise     |
     |     enB            | connected to internal node          | high     |
-    |     addrB          | connected to signal <wa0<9:1>>      |          |
+    |     addrB          | connected to signal <wa0<10:1>>     |          |
     |     doB            | connected to signal <word0>         |          |
     -----------------------------------------------------------------------
     | optimization       | speed                               |          |
     -----------------------------------------------------------------------
+	The following adders/subtractors are grouped into adder tree <Madd_n0565_Madd1> :
+ 	<Madd_n0953_Madd> in block <lenet_top>, 	<Madd_n0956_Madd> in block <lenet_top>, 	<Madd_n0565_Madd> in block <lenet_top>.
+	Multiplier <Mmult_PWR_5_o_nk[9]_MuLt_38_OUT> in block <lenet_top> and adder/subtractor <Madd_n0920_Madd> in block <lenet_top> are combined into a MAC<Maddsub_PWR_5_o_nk[9]_MuLt_38_OUT>.
 INFO:Xst:3212 - HDL ADVISOR - Asynchronous or synchronous initialization of the register <layer> prevents it from being combined with the RAM <Mram_shifts> for implementation as read-only block RAM.
     -----------------------------------------------------------------------
     | ram_type           | Distributed                         |          |
@@ -733,7 +799,7 @@ INFO:Xst:3218 - HDL ADVISOR - The RAM <Mram_biases> will be implemented on LUTs 
     | Port A                                                              |
     |     aspect ratio   | 236-word x 16-bit                   |          |
     |     weA            | connected to signal <GND>           | high     |
-    |     addrA          | connected to signal <bb[7]_GND_19_o_add_64_OUT> |          |
+    |     addrA          | connected to signal <bb[7]_GND_19_o_add_136_OUT> |          |
     |     diA            | connected to signal <GND>           |          |
     |     doA            | connected to internal node          |          |
     -----------------------------------------------------------------------
@@ -764,73 +830,80 @@ Macro Statistics
 # RAMs                                                 : 6
  1176x8-bit dual-port block RAM                        : 1
  236x16-bit single-port distributed Read Only RAM      : 1
- 400x16-bit dual-port block RAM                        : 2
  4704x8-bit dual-port block RAM                        : 1
  5x5-bit single-port distributed Read Only RAM         : 1
-# MACs                                                 : 4
- 8x8-to-16-bit MAC                                     : 4
-# Adders/Subtractors                                   : 37
- 10-bit adder                                          : 2
- 10-bit subtractor                                     : 1
+ 800x16-bit dual-port block RAM                        : 2
+# MACs                                                 : 17
+ 10x2-to-11-bit MAC                                    : 1
+ 8x8-to-16-bit MAC                                     : 16
+# Adders/Subtractors                                   : 48
+ 10-bit adder                                          : 1
  11-bit adder                                          : 3
- 11-bit subtractor                                     : 1
- 12-bit subtractor                                     : 1
- 13-bit adder                                          : 12
- 13-bit adder carry in                                 : 2
+ 11-bit subtractor                                     : 5
+ 12-bit subtractor                                     : 2
+ 13-bit adder                                          : 9
  13-bit subtractor                                     : 1
+ 14-bit adder                                          : 3
+ 15-bit adder                                          : 2
+ 15-bit adder carry in                                 : 1
  16-bit adder                                          : 2
  3-bit adder                                           : 1
- 7-bit adder                                           : 4
- 8-bit adder                                           : 1
- 8-bit adder carry in                                  : 1
- 9-bit adder                                           : 5
+ 32-bit adder                                          : 1
+ 6-bit adder                                           : 1
+ 6-bit subtractor                                      : 1
+ 7-bit adder                                           : 3
+ 7-bit subtractor                                      : 1
+ 8-bit adder                                           : 3
+ 9-bit adder                                           : 7
+ 9-bit subtractor                                      : 1
+# Adder Trees                                          : 1
+ 13-bit / 4-inputs adder tree                          : 1
 # Counters                                             : 12
- 10-bit up counter                                     : 2
+ 10-bit up counter                                     : 3
  11-bit up counter                                     : 1
  15-bit up counter                                     : 1
  16-bit down counter                                   : 1
- 2-bit up counter                                      : 1
  3-bit up counter                                      : 2
  32-bit up counter                                     : 1
- 4-bit up counter                                      : 2
- 9-bit up counter                                      : 1
+ 4-bit up counter                                      : 3
 # Accumulators                                         : 3
  13-bit up loadable accumulator                        : 2
  16-bit up loadable accumulator                        : 1
-# Registers                                            : 464
- Flip-Flops                                            : 464
-# Comparators                                          : 26
- 10-bit comparator greater                             : 3
- 10-bit comparator lessequal                           : 1
+# Registers                                            : 742
+ Flip-Flops                                            : 742
+# Comparators                                          : 37
+ 10-bit comparator greater                             : 2
+ 10-bit comparator lessequal                           : 3
  11-bit comparator equal                               : 1
- 11-bit comparator greater                             : 2
- 3-bit comparator greater                              : 1
+ 3-bit comparator greater                              : 6
  32-bit comparator equal                               : 2
- 32-bit comparator greater                             : 3
+ 32-bit comparator greater                             : 6
+ 32-bit comparator lessequal                           : 2
+ 6-bit comparator lessequal                            : 1
  7-bit comparator greater                              : 2
- 7-bit comparator lessequal                            : 2
+ 7-bit comparator lessequal                            : 1
  8-bit comparator greater                              : 5
- 9-bit comparator greater                              : 4
-# Multiplexers                                         : 123
+ 9-bit comparator greater                              : 6
+# Multiplexers                                         : 139
  1-bit 2-to-1 multiplexer                              : 35
- 10-bit 2-to-1 multiplexer                             : 9
- 11-bit 2-to-1 multiplexer                             : 3
- 13-bit 2-to-1 multiplexer                             : 17
+ 10-bit 2-to-1 multiplexer                             : 7
+ 11-bit 2-to-1 multiplexer                             : 13
+ 13-bit 2-to-1 multiplexer                             : 19
  16-bit 2-to-1 multiplexer                             : 3
  2-bit 2-to-1 multiplexer                              : 6
  2-bit 4-to-1 multiplexer                              : 1
  24-bit 2-to-1 multiplexer                             : 1
  3-bit 2-to-1 multiplexer                              : 2
- 32-bit 2-to-1 multiplexer                             : 2
+ 32-bit 2-to-1 multiplexer                             : 7
  4-bit 2-to-1 multiplexer                              : 1
- 6-bit 2-to-1 multiplexer                              : 14
+ 6-bit 2-to-1 multiplexer                              : 15
  8-bit 2-to-1 multiplexer                              : 18
  8-bit 7-to-1 multiplexer                              : 1
  9-bit 2-to-1 multiplexer                              : 9
  9-bit 3-to-1 multiplexer                              : 1
 # Logic shifters                                       : 2
- 112-bit shifter logical right                         : 1
  16-bit shifter arithmetic right                       : 1
+ 496-bit shifter logical right                         : 1
 # FSMs                                                 : 3
 
 =========================================================================
@@ -883,29 +956,33 @@ Optimizing FSM <ram/FSM_1> on signal <state[1:4]> with user encoding.
  1010  | 1010
 -------------------
 Analyzing FSM <MFsm> for best encoding.
-Optimizing FSM <npu/FSM_2> on signal <state[1:14]> with one-hot encoding.
--------------------------
+Optimizing FSM <npu/FSM_2> on signal <state[1:15]> with one-hot encoding.
+--------------------------
  State | Encoding
--------------------------
- 0000  | 00000000000001
- 0001  | 00000000000010
- 1100  | 00000000000100
- 1000  | 00000000001000
- 0100  | 00000000010000
- 1011  | 00000000100000
- 0101  | 00000001000000
- 0010  | 00000010000000
- 1001  | 00000100000000
- 0111  | 00001000000000
- 0011  | 00010000000000
- 1010  | 00100000000000
- 0110  | 01000000000000
- 1101  | 10000000000000
--------------------------
-WARNING:Xst:1710 - FF/Latch <obase_0> (without init value) has a constant value of 0 in block <lenet_top>. This FF/Latch will be trimmed during the optimization process.
+--------------------------
+ 0000  | 000000000000001
+ 0001  | 000000000000010
+ 1100  | 000000000000100
+ 1000  | 000000000001000
+ 0100  | 000000000010000
+ 1011  | 000000000100000
+ 0101  | 000000001000000
+ 0010  | 000000010000000
+ 1001  | 000000100000000
+ 0111  | 000001000000000
+ 1110  | 000010000000000
+ 1010  | 000100000000000
+ 0110  | 001000000000000
+ 1101  | 010000000000000
+ 0011  | 100000000000000
+--------------------------
+WARNING:Xst:1710 - FF/Latch <obase_1> (without init value) has a constant value of 0 in block <lenet_top>. This FF/Latch will be trimmed during the optimization process.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <obase_0> (without init value) has a constant value of 0 in block <lenet_top>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <bb_0> (without init value) has a constant value of 0 in block <lenet_top>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <oc_7> (without init value) has a constant value of 0 in block <lenet_top>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <oc_0> (without init value) has a constant value of 0 in block <lenet_top>. This FF/Latch will be trimmed during the optimization process.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <nk_9> (without init value) has a constant value of 0 in block <lenet_top>. This FF/Latch will be trimmed during the optimization process.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <nk_4> (without init value) has a constant value of 1 in block <lenet_top>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <np_7> (without init value) has a constant value of 0 in block <lenet_top>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <np_3> (without init value) has a constant value of 0 in block <lenet_top>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <np_1> (without init value) has a constant value of 0 in block <lenet_top>. This FF/Latch will be trimmed during the optimization process.
@@ -915,8 +992,6 @@ WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <plane_5> (without i
 WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <plane_4> (without init value) has a constant value of 0 in block <lenet_top>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <plane_3> (without init value) has a constant value of 0 in block <lenet_top>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <plane_1> (without init value) has a constant value of 0 in block <lenet_top>. This FF/Latch will be trimmed during the optimization process.
-WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <nk_9> (without init value) has a constant value of 0 in block <lenet_top>. This FF/Latch will be trimmed during the optimization process.
-WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <nk_4> (without init value) has a constant value of 1 in block <lenet_top>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <ow_5> (without init value) has a constant value of 0 in block <lenet_top>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <iw_4> (without init value) has a constant value of 0 in block <lenet_top>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <ks_5> (without init value) has a constant value of 0 in block <lenet_top>. This FF/Latch will be trimmed during the optimization process.
@@ -924,40 +999,39 @@ WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <ks_4> (without init
 WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <ks_3> (without init value) has a constant value of 0 in block <lenet_top>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <ks_1> (without init value) has a constant value of 0 in block <lenet_top>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <ks_0> (without init value) has a constant value of 1 in block <lenet_top>. This FF/Latch will be trimmed during the optimization process.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <f_1> (without init value) has a constant value of 0 in block <lenet_top>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <f_0> (without init value) has a constant value of 0 in block <lenet_top>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1710 - FF/Latch <tx_shift_9> (without init value) has a constant value of 1 in block <uart_lenet_top>. This FF/Latch will be trimmed during the optimization process.
 INFO:Xst:2261 - The FF/Latch <nk_5> in Unit <lenet_top> is equivalent to the following FF/Latch, which will be removed : <bb_3> 
+INFO:Xst:2261 - The FF/Latch <bb_5> in Unit <lenet_top> is equivalent to the following FF/Latch, which will be removed : <bb_6> 
+INFO:Xst:2261 - The FF/Latch <iw_1> in Unit <lenet_top> is equivalent to the following 9 FFs/Latches, which will be removed : <iw_2> <iw_3> <ow_1> <plane_2> <plane_6> <plane_7> <np_2> <np_5> <np_6> 
 INFO:Xst:2261 - The FF/Latch <nk_8> in Unit <lenet_top> is equivalent to the following FF/Latch, which will be removed : <bb_4> 
 INFO:Xst:2261 - The FF/Latch <nk_6> in Unit <lenet_top> is equivalent to the following FF/Latch, which will be removed : <bb_7> 
-INFO:Xst:2261 - The FF/Latch <bb_5> in Unit <lenet_top> is equivalent to the following FF/Latch, which will be removed : <bb_6> 
-INFO:Xst:2261 - The FF/Latch <iw_0> in Unit <lenet_top> is equivalent to the following 3 FFs/Latches, which will be removed : <ow_0> <plane_0> <np_0> 
-INFO:Xst:2261 - The FF/Latch <iw_1> in Unit <lenet_top> is equivalent to the following 9 FFs/Latches, which will be removed : <iw_2> <iw_3> <ow_1> <plane_2> <plane_6> <plane_7> <np_2> <np_5> <np_6> 
-INFO:Xst:2261 - The FF/Latch <iw_5> in Unit <lenet_top> is equivalent to the following 7 FFs/Latches, which will be removed : <ow_2> <ow_4> <nk_0> <plane_10> <np_4> <np_8> <np_9> 
+INFO:Xst:2261 - The FF/Latch <iw_5> in Unit <lenet_top> is equivalent to the following 7 FFs/Latches, which will be removed : <ow_2> <ow_4> <plane_10> <np_4> <np_8> <np_9> <nk_0> 
 INFO:Xst:2261 - The FF/Latch <nk_3> in Unit <lenet_top> is equivalent to the following FF/Latch, which will be removed : <oc_2> 
 INFO:Xst:2261 - The FF/Latch <ks_2> in Unit <lenet_top> is equivalent to the following FF/Latch, which will be removed : <ow_3> 
+INFO:Xst:2261 - The FF/Latch <iw_0> in Unit <lenet_top> is equivalent to the following 3 FFs/Latches, which will be removed : <ow_0> <plane_0> <np_0> 
+
+Optimizing unit <os_array_raw> ...
 
 Optimizing unit <uart_lenet_top> ...
 
 Optimizing unit <lenet_top> ...
-WARNING:Xst:1710 - FF/Latch <poolx_5> (without init value) has a constant value of 0 in block <lenet_top>. This FF/Latch will be trimmed during the optimization process.
-WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <px_5> (without init value) has a constant value of 0 in block <lenet_top>. This FF/Latch will be trimmed during the optimization process.
+WARNING:Xst:1710 - FF/Latch <px_5> (without init value) has a constant value of 0 in block <lenet_top>. This FF/Latch will be trimmed during the optimization process.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <poolx_5> (without init value) has a constant value of 0 in block <lenet_top>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <kx_3> (without init value) has a constant value of 0 in block <lenet_top>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <kx_5> (without init value) has a constant value of 0 in block <lenet_top>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <ky_3> (without init value) has a constant value of 0 in block <lenet_top>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <ky_5> (without init value) has a constant value of 0 in block <lenet_top>. This FF/Latch will be trimmed during the optimization process.
 INFO:Xst:2261 - The FF/Latch <oc_4> in Unit <lenet_top> is equivalent to the following FF/Latch, which will be removed : <bb_2> 
-WARNING:Xst:1710 - FF/Latch <p_0> (without init value) has a constant value of 0 in block <lenet_top>. This FF/Latch will be trimmed during the optimization process.
-WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <poolx_0> (without init value) has a constant value of 0 in block <lenet_top>. This FF/Latch will be trimmed during the optimization process.
-WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <px_0> (without init value) has a constant value of 0 in block <lenet_top>. This FF/Latch will be trimmed during the optimization process.
+WARNING:Xst:1710 - FF/Latch <poolx_0> (without init value) has a constant value of 0 in block <lenet_top>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <kx_4> (without init value) has a constant value of 0 in block <lenet_top>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <ky_4> (without init value) has a constant value of 0 in block <lenet_top>. This FF/Latch will be trimmed during the optimization process.
 INFO:Xst:2261 - The FF/Latch <nk_8> in Unit <lenet_top> is equivalent to the following FF/Latch, which will be removed : <oc_5> 
 INFO:Xst:2261 - The FF/Latch <iw_1> in Unit <lenet_top> is equivalent to the following FF/Latch, which will be removed : <nk_1> 
-WARNING:Xst:1710 - FF/Latch <p_0> (without init value) has a constant value of 0 in block <lenet_top>. This FF/Latch will be trimmed during the optimization process.
+WARNING:Xst:1710 - FF/Latch <px_5> (without init value) has a constant value of 0 in block <lenet_top>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <poolx_0> (without init value) has a constant value of 0 in block <lenet_top>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <poolx_5> (without init value) has a constant value of 0 in block <lenet_top>. This FF/Latch will be trimmed during the optimization process.
-WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <px_0> (without init value) has a constant value of 0 in block <lenet_top>. This FF/Latch will be trimmed during the optimization process.
-WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <px_5> (without init value) has a constant value of 0 in block <lenet_top>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <kx_3> (without init value) has a constant value of 0 in block <lenet_top>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <kx_4> (without init value) has a constant value of 0 in block <lenet_top>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <kx_5> (without init value) has a constant value of 0 in block <lenet_top>. This FF/Latch will be trimmed during the optimization process.
@@ -965,8 +1039,8 @@ WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <ky_3> (without init
 WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <ky_4> (without init value) has a constant value of 0 in block <lenet_top>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <ky_5> (without init value) has a constant value of 0 in block <lenet_top>. This FF/Latch will be trimmed during the optimization process.
 INFO:Xst:2261 - The FF/Latch <nk_8> in Unit <lenet_top> is equivalent to the following FF/Latch, which will be removed : <oc_5> 
-INFO:Xst:2261 - The FF/Latch <oc_4> in Unit <lenet_top> is equivalent to the following FF/Latch, which will be removed : <bb_2> 
 INFO:Xst:2261 - The FF/Latch <iw_1> in Unit <lenet_top> is equivalent to the following FF/Latch, which will be removed : <nk_1> 
+INFO:Xst:2261 - The FF/Latch <oc_4> in Unit <lenet_top> is equivalent to the following FF/Latch, which will be removed : <bb_2> 
 
 Optimizing unit <os_pe_raw> ...
 WARNING:Xst:1710 - FF/Latch <ram/s_a_12> (without init value) has a constant value of 0 in block <uart_lenet_top>. This FF/Latch will be trimmed during the optimization process.
@@ -982,51 +1056,93 @@ WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <ram/a_19> (without 
 WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <ram/a_18> (without init value) has a constant value of 0 in block <uart_lenet_top>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <ram/a_17> (without init value) has a constant value of 0 in block <uart_lenet_top>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <ram/a_16> (without init value) has a constant value of 0 in block <uart_lenet_top>. This FF/Latch will be trimmed during the optimization process.
-WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[0].GEN_COL[1].pe_inst/ao_7> of sequential type is unconnected in block <uart_lenet_top>.
-WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[0].GEN_COL[1].pe_inst/ao_6> of sequential type is unconnected in block <uart_lenet_top>.
-WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[0].GEN_COL[1].pe_inst/ao_5> of sequential type is unconnected in block <uart_lenet_top>.
-WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[0].GEN_COL[1].pe_inst/ao_4> of sequential type is unconnected in block <uart_lenet_top>.
-WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[0].GEN_COL[1].pe_inst/ao_3> of sequential type is unconnected in block <uart_lenet_top>.
-WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[0].GEN_COL[1].pe_inst/ao_2> of sequential type is unconnected in block <uart_lenet_top>.
-WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[0].GEN_COL[1].pe_inst/ao_1> of sequential type is unconnected in block <uart_lenet_top>.
-WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[0].GEN_COL[1].pe_inst/ao_0> of sequential type is unconnected in block <uart_lenet_top>.
-WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[0].GEN_COL[1].pe_inst/avo> of sequential type is unconnected in block <uart_lenet_top>.
-WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[1].GEN_COL[0].pe_inst/wvo> of sequential type is unconnected in block <uart_lenet_top>.
-WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[1].GEN_COL[0].pe_inst/wo_7> of sequential type is unconnected in block <uart_lenet_top>.
-WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[1].GEN_COL[0].pe_inst/wo_6> of sequential type is unconnected in block <uart_lenet_top>.
-WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[1].GEN_COL[0].pe_inst/wo_5> of sequential type is unconnected in block <uart_lenet_top>.
-WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[1].GEN_COL[0].pe_inst/wo_4> of sequential type is unconnected in block <uart_lenet_top>.
-WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[1].GEN_COL[0].pe_inst/wo_3> of sequential type is unconnected in block <uart_lenet_top>.
-WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[1].GEN_COL[0].pe_inst/wo_2> of sequential type is unconnected in block <uart_lenet_top>.
-WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[1].GEN_COL[0].pe_inst/wo_1> of sequential type is unconnected in block <uart_lenet_top>.
-WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[1].GEN_COL[0].pe_inst/wo_0> of sequential type is unconnected in block <uart_lenet_top>.
-WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[1].GEN_COL[1].pe_inst/wvo> of sequential type is unconnected in block <uart_lenet_top>.
-WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[1].GEN_COL[1].pe_inst/wo_7> of sequential type is unconnected in block <uart_lenet_top>.
-WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[1].GEN_COL[1].pe_inst/wo_6> of sequential type is unconnected in block <uart_lenet_top>.
-WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[1].GEN_COL[1].pe_inst/wo_5> of sequential type is unconnected in block <uart_lenet_top>.
-WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[1].GEN_COL[1].pe_inst/wo_4> of sequential type is unconnected in block <uart_lenet_top>.
-WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[1].GEN_COL[1].pe_inst/wo_3> of sequential type is unconnected in block <uart_lenet_top>.
-WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[1].GEN_COL[1].pe_inst/wo_2> of sequential type is unconnected in block <uart_lenet_top>.
-WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[1].GEN_COL[1].pe_inst/wo_1> of sequential type is unconnected in block <uart_lenet_top>.
-WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[1].GEN_COL[1].pe_inst/wo_0> of sequential type is unconnected in block <uart_lenet_top>.
-WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[1].GEN_COL[1].pe_inst/ao_7> of sequential type is unconnected in block <uart_lenet_top>.
-WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[1].GEN_COL[1].pe_inst/ao_6> of sequential type is unconnected in block <uart_lenet_top>.
-WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[1].GEN_COL[1].pe_inst/ao_5> of sequential type is unconnected in block <uart_lenet_top>.
-WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[1].GEN_COL[1].pe_inst/ao_4> of sequential type is unconnected in block <uart_lenet_top>.
-WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[1].GEN_COL[1].pe_inst/ao_3> of sequential type is unconnected in block <uart_lenet_top>.
-WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[1].GEN_COL[1].pe_inst/ao_2> of sequential type is unconnected in block <uart_lenet_top>.
-WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[1].GEN_COL[1].pe_inst/ao_1> of sequential type is unconnected in block <uart_lenet_top>.
-WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[1].GEN_COL[1].pe_inst/ao_0> of sequential type is unconnected in block <uart_lenet_top>.
-WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[1].GEN_COL[1].pe_inst/avo> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[3].GEN_COL[3].pe_inst/wvo> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[3].GEN_COL[3].pe_inst/wo_7> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[3].GEN_COL[3].pe_inst/wo_6> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[3].GEN_COL[3].pe_inst/wo_5> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[3].GEN_COL[3].pe_inst/wo_4> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[3].GEN_COL[3].pe_inst/wo_3> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[3].GEN_COL[3].pe_inst/wo_2> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[3].GEN_COL[3].pe_inst/wo_1> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[3].GEN_COL[3].pe_inst/wo_0> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[3].GEN_COL[3].pe_inst/ao_7> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[3].GEN_COL[3].pe_inst/ao_6> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[3].GEN_COL[3].pe_inst/ao_5> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[3].GEN_COL[3].pe_inst/ao_4> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[3].GEN_COL[3].pe_inst/ao_3> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[3].GEN_COL[3].pe_inst/ao_2> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[3].GEN_COL[3].pe_inst/ao_1> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[3].GEN_COL[3].pe_inst/ao_0> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[3].GEN_COL[3].pe_inst/avo> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[3].GEN_COL[2].pe_inst/wvo> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[3].GEN_COL[2].pe_inst/wo_7> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[3].GEN_COL[2].pe_inst/wo_6> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[3].GEN_COL[2].pe_inst/wo_5> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[3].GEN_COL[2].pe_inst/wo_4> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[3].GEN_COL[2].pe_inst/wo_3> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[3].GEN_COL[2].pe_inst/wo_2> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[3].GEN_COL[2].pe_inst/wo_1> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[3].GEN_COL[2].pe_inst/wo_0> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[3].GEN_COL[1].pe_inst/wvo> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[3].GEN_COL[1].pe_inst/wo_7> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[3].GEN_COL[1].pe_inst/wo_6> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[3].GEN_COL[1].pe_inst/wo_5> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[3].GEN_COL[1].pe_inst/wo_4> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[3].GEN_COL[1].pe_inst/wo_3> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[3].GEN_COL[1].pe_inst/wo_2> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[3].GEN_COL[1].pe_inst/wo_1> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[3].GEN_COL[1].pe_inst/wo_0> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[3].GEN_COL[0].pe_inst/wvo> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[3].GEN_COL[0].pe_inst/wo_7> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[3].GEN_COL[0].pe_inst/wo_6> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[3].GEN_COL[0].pe_inst/wo_5> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[3].GEN_COL[0].pe_inst/wo_4> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[3].GEN_COL[0].pe_inst/wo_3> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[3].GEN_COL[0].pe_inst/wo_2> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[3].GEN_COL[0].pe_inst/wo_1> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[3].GEN_COL[0].pe_inst/wo_0> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[2].GEN_COL[3].pe_inst/ao_7> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[2].GEN_COL[3].pe_inst/ao_6> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[2].GEN_COL[3].pe_inst/ao_5> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[2].GEN_COL[3].pe_inst/ao_4> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[2].GEN_COL[3].pe_inst/ao_3> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[2].GEN_COL[3].pe_inst/ao_2> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[2].GEN_COL[3].pe_inst/ao_1> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[2].GEN_COL[3].pe_inst/ao_0> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[2].GEN_COL[3].pe_inst/avo> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[1].GEN_COL[3].pe_inst/ao_7> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[1].GEN_COL[3].pe_inst/ao_6> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[1].GEN_COL[3].pe_inst/ao_5> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[1].GEN_COL[3].pe_inst/ao_4> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[1].GEN_COL[3].pe_inst/ao_3> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[1].GEN_COL[3].pe_inst/ao_2> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[1].GEN_COL[3].pe_inst/ao_1> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[1].GEN_COL[3].pe_inst/ao_0> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[1].GEN_COL[3].pe_inst/avo> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[0].GEN_COL[3].pe_inst/ao_7> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[0].GEN_COL[3].pe_inst/ao_6> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[0].GEN_COL[3].pe_inst/ao_5> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[0].GEN_COL[3].pe_inst/ao_4> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[0].GEN_COL[3].pe_inst/ao_3> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[0].GEN_COL[3].pe_inst/ao_2> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[0].GEN_COL[3].pe_inst/ao_1> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[0].GEN_COL[3].pe_inst/ao_0> of sequential type is unconnected in block <uart_lenet_top>.
+WARNING:Xst:2677 - Node <npu/array_inst/GEN_ROW[0].GEN_COL[3].pe_inst/avo> of sequential type is unconnected in block <uart_lenet_top>.
 WARNING:Xst:1710 - FF/Latch <ram/waitcnt_15> (without init value) has a constant value of 0 in block <uart_lenet_top>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <ram/waitcnt_14> (without init value) has a constant value of 0 in block <uart_lenet_top>. This FF/Latch will be trimmed during the optimization process.
 WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <npu/wbase_0> (without init value) has a constant value of 0 in block <uart_lenet_top>. This FF/Latch will be trimmed during the optimization process.
-WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <npu/pbase_0> (without init value) has a constant value of 0 in block <uart_lenet_top>. This FF/Latch will be trimmed during the optimization process.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <npu/px_1> (without init value) has a constant value of 0 in block <uart_lenet_top>. This FF/Latch will be trimmed during the optimization process.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <npu/px_0> (without init value) has a constant value of 0 in block <uart_lenet_top>. This FF/Latch will be trimmed during the optimization process.
+INFO:Xst:2261 - The FF/Latch <npu/pbase_0> in Unit <uart_lenet_top> is equivalent to the following FF/Latch, which will be removed : <npu/p_0> 
 INFO:Xst:2261 - The FF/Latch <npu/pbase_1> in Unit <uart_lenet_top> is equivalent to the following FF/Latch, which will be removed : <npu/p_1> 
 
 Mapping all equations...
 Building and optimizing final netlist ...
-Found area constraint ratio of 100 (+ 5) on block uart_lenet_top, actual ratio is 26.
+Found area constraint ratio of 100 (+ 5) on block uart_lenet_top, actual ratio is 33.
+FlipFlop npu/f_2 has been replicated 1 time(s)
+FlipFlop npu/nk_5 has been replicated 2 time(s)
+FlipFlop npu/nk_8 has been replicated 2 time(s)
+FlipFlop npu/s_1 has been replicated 2 time(s)
 
 Final Macro Processing ...
 
@@ -1034,8 +1150,8 @@ Final Macro Processing ...
 Final Register Report
 
 Macro Statistics
-# Registers                                            : 489
- Flip-Flops                                            : 489
+# Registers                                            : 628
+ Flip-Flops                                            : 628
 
 =========================================================================
 
@@ -1058,41 +1174,41 @@ Top Level Output File Name         : uart_lenet_top.ngc
 
 Primitive and Black Box Usage:
 ------------------------------
-# BELS                             : 1982
+# BELS                             : 2452
 #      GND                         : 1
-#      INV                         : 23
-#      LUT1                        : 67
-#      LUT2                        : 244
-#      LUT3                        : 226
-#      LUT4                        : 175
-#      LUT5                        : 171
-#      LUT6                        : 344
-#      MUXCY                       : 342
-#      MUXF7                       : 35
+#      INV                         : 33
+#      LUT1                        : 54
+#      LUT2                        : 378
+#      LUT3                        : 267
+#      LUT4                        : 158
+#      LUT5                        : 215
+#      LUT6                        : 456
+#      MUXCY                       : 424
+#      MUXF7                       : 26
 #      MUXF8                       : 11
 #      VCC                         : 1
-#      XORCY                       : 342
-# FlipFlops/Latches                : 489
+#      XORCY                       : 428
+# FlipFlops/Latches                : 628
+#      FD                          : 33
 #      FDC                         : 18
 #      FDCE                        : 115
-#      FDE                         : 209
+#      FDE                         : 230
 #      FDP                         : 2
 #      FDPE                        : 9
-#      FDR                         : 21
-#      FDRE                        : 106
+#      FDR                         : 26
+#      FDRE                        : 186
 #      FDS                         : 4
 #      FDSE                        : 5
 # RAMS                             : 7
-#      RAMB16BWER                  : 5
-#      RAMB8BWER                   : 2
+#      RAMB16BWER                  : 7
 # Clock Buffers                    : 1
 #      BUFG                        : 1
 # IO Buffers                       : 43
 #      IBUF                        : 3
 #      IOBUF                       : 16
 #      OBUF                        : 24
-# DSPs                             : 4
-#      DSP48A1                     : 4
+# DSPs                             : 16
+#      DSP48A1                     : 16
 
 Device utilization summary:
 ---------------------------
@@ -1101,26 +1217,26 @@ Selected Device : 6slx9ftg256-2
 
 
 Slice Logic Utilization: 
- Number of Slice Registers:             489  out of  11440     4%  
- Number of Slice LUTs:                 1250  out of   5720    21%  
-    Number used as Logic:              1250  out of   5720    21%  
+ Number of Slice Registers:             628  out of  11440     5%  
+ Number of Slice LUTs:                 1561  out of   5720    27%  
+    Number used as Logic:              1561  out of   5720    27%  
 
 Slice Logic Distribution: 
- Number of LUT Flip Flop pairs used:   1321
-   Number with an unused Flip Flop:     832  out of   1321    62%  
-   Number with an unused LUT:            71  out of   1321     5%  
-   Number of fully used LUT-FF pairs:   418  out of   1321    31%  
-   Number of unique control sets:        47
+ Number of LUT Flip Flop pairs used:   1730
+   Number with an unused Flip Flop:    1102  out of   1730    63%  
+   Number with an unused LUT:           169  out of   1730     9%  
+   Number of fully used LUT-FF pairs:   459  out of   1730    26%  
+   Number of unique control sets:        45
 
 IO Utilization: 
  Number of IOs:                          43
  Number of bonded IOBs:                  43  out of    186    23%  
 
 Specific Feature Utilization:
- Number of Block RAM/FIFO:                6  out of     32    18%  
-    Number using Block RAM only:          6
+ Number of Block RAM/FIFO:                7  out of     32    21%  
+    Number using Block RAM only:          7
  Number of BUFG/BUFGCTRLs:                1  out of     16     6%  
- Number of DSP48A1s:                      4  out of     16    25%  
+ Number of DSP48A1s:                     16  out of     16   100%  
 
 ---------------------------
 Partition Resource Summary:
@@ -1143,7 +1259,7 @@ Clock Information:
 -----------------------------------+------------------------+-------+
 Clock Signal                       | Clock buffer(FF name)  | Load  |
 -----------------------------------+------------------------+-------+
-clk                                | IBUF+BUFG              | 500   |
+clk                                | IBUF+BUFG              | 651   |
 -----------------------------------+------------------------+-------+
 
 Asynchronous Control Signals Information:
@@ -1154,8 +1270,8 @@ Timing Summary:
 ---------------
 Speed Grade: -2
 
-   Minimum period: 12.647ns (Maximum Frequency: 79.072MHz)
-   Minimum input arrival time before clock: 7.325ns
+   Minimum period: 12.782ns (Maximum Frequency: 78.238MHz)
+   Minimum input arrival time before clock: 7.719ns
    Maximum output required time after clock: 5.554ns
    Maximum combinational path delay: 5.857ns
 
@@ -1165,73 +1281,64 @@ All values displayed in nanoseconds (ns)
 
 =========================================================================
 Timing constraint: Default period analysis for Clock 'clk'
-  Clock period: 12.647ns (frequency: 79.072MHz)
-  Total number of paths / destination ports: 3161191 / 1332
+  Clock period: 12.782ns (frequency: 78.238MHz)
+  Total number of paths / destination ports: 3707428 / 2165
 -------------------------------------------------------------------------
-Delay:               12.647ns (Levels of Logic = 27)
-  Source:            npu/f_1 (FF)
+Delay:               12.782ns (Levels of Logic = 18)
+  Source:            npu/f_2 (FF)
   Destination:       npu/mem1/Mram_mem3 (RAM)
   Source Clock:      clk rising
   Destination Clock: clk rising
 
-  Data Path: npu/f_1 to npu/mem1/Mram_mem3
+  Data Path: npu/f_2 to npu/mem1/Mram_mem3
                                 Gate     Net
     Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
     ----------------------------------------  ------------
-     FDE:C->Q             12   0.525   1.069  npu/f_1 (npu/f_1)
-     LUT2:I1->O            1   0.254   0.000  npu/Madd_bb[7]_GND_19_o_add_64_OUT_Madd_lut<1> (npu/Madd_bb[7]_GND_19_o_add_64_OUT_Madd_lut<1>)
-     MUXCY:S->O            1   0.215   0.000  npu/Madd_bb[7]_GND_19_o_add_64_OUT_Madd_cy<1> (npu/Madd_bb[7]_GND_19_o_add_64_OUT_Madd_cy<1>)
-     XORCY:CI->O          44   0.206   1.997  npu/Madd_bb[7]_GND_19_o_add_64_OUT_Madd_xor<2> (npu/bb[7]_GND_19_o_add_64_OUT<2>)
-     LUT6:I2->O            1   0.254   0.000  npu_Mram_biases1 (npu_Mram_biases)
-     MUXF7:I1->O           1   0.175   0.000  npu_Mram_biases_f7 (npu_Mram_biases_f7)
-     MUXF8:I1->O           1   0.152   0.682  npu_Mram_biases_f8 (npu/n0810<0>)
-     LUT2:I1->O            1   0.254   0.000  npu/Madd_accum[63]_bb[7]_add_68_OUT_lut<0> (npu/Madd_accum[63]_bb[7]_add_68_OUT_lut<0>)
-     MUXCY:S->O            1   0.215   0.000  npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<0> (npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<0>)
-     MUXCY:CI->O           1   0.023   0.000  npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<1> (npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<1>)
-     MUXCY:CI->O           1   0.023   0.000  npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<2> (npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<2>)
-     MUXCY:CI->O           1   0.023   0.000  npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<3> (npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<3>)
-     MUXCY:CI->O           1   0.023   0.000  npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<4> (npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<4>)
-     MUXCY:CI->O           1   0.023   0.000  npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<5> (npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<5>)
-     MUXCY:CI->O           1   0.023   0.000  npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<6> (npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<6>)
-     MUXCY:CI->O           1   0.023   0.000  npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<7> (npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<7>)
-     MUXCY:CI->O           1   0.023   0.000  npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<8> (npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<8>)
-     MUXCY:CI->O           1   0.023   0.000  npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<9> (npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<9>)
-     MUXCY:CI->O           1   0.023   0.000  npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<10> (npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<10>)
-     MUXCY:CI->O           1   0.023   0.000  npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<11> (npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<11>)
-     MUXCY:CI->O           1   0.023   0.000  npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<12> (npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<12>)
-     MUXCY:CI->O           1   0.023   0.000  npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<13> (npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<13>)
-     MUXCY:CI->O           0   0.023   0.000  npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<14> (npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<14>)
-     XORCY:CI->O          27   0.206   1.436  npu/Madd_accum[63]_bb[7]_add_68_OUT_xor<15> (npu/Sh351)
-     LUT5:I4->O            8   0.254   1.052  npu/Sh3661 (npu/Sh366)
-     LUT6:I4->O            7   0.250   0.910  npu/state_wrdata<0>2 (npu/state_wrdata<0>2)
-     LUT6:I5->O            1   0.254   0.682  npu/state_wrdata<5>2 (npu/state_wrdata<5>1)
-     LUT6:I5->O            2   0.254   0.725  npu/state_wrdata<5>3 (npu/wrdata<5>)
-     RAMB16BWER:DIA1           0.300          npu/mem1/Mram_mem3
+     FDE:C->Q             19   0.525   1.261  npu/f_2 (npu/f_2)
+     LUT2:I1->O            2   0.254   0.726  npu/Madd_bb[7]_GND_19_o_add_136_OUT21 (npu/Madd_bb[7]_GND_19_o_add_136_OUT2)
+     LUT6:I5->O            2   0.254   0.726  npu/Madd_bb[7]_GND_19_o_add_136_OUT_cy<0>5 (npu/Madd_bb[7]_GND_19_o_add_136_OUT_cy<0>4)
+     LUT6:I5->O           22   0.254   1.333  npu/Madd_bb[7]_GND_19_o_add_136_OUT_xor<0>71 (npu/bb[7]_GND_19_o_add_136_OUT<6>)
+     MUXF7:S->O            1   0.185   0.000  npu_Mram_biases_f7 (npu_Mram_biases_f7)
+     MUXF8:I1->O           1   0.152   0.682  npu_Mram_biases_f8 (npu/n0966<0>)
+     LUT2:I1->O            1   0.254   0.000  npu/Madd_accum[255]_bb[7]_add_140_OUT_lut<0> (npu/Madd_accum[255]_bb[7]_add_140_OUT_lut<0>)
+     MUXCY:S->O            1   0.215   0.000  npu/Madd_accum[255]_bb[7]_add_140_OUT_cy<0> (npu/Madd_accum[255]_bb[7]_add_140_OUT_cy<0>)
+     MUXCY:CI->O           1   0.023   0.000  npu/Madd_accum[255]_bb[7]_add_140_OUT_cy<1> (npu/Madd_accum[255]_bb[7]_add_140_OUT_cy<1>)
+     MUXCY:CI->O           1   0.023   0.000  npu/Madd_accum[255]_bb[7]_add_140_OUT_cy<2> (npu/Madd_accum[255]_bb[7]_add_140_OUT_cy<2>)
+     MUXCY:CI->O           1   0.023   0.000  npu/Madd_accum[255]_bb[7]_add_140_OUT_cy<3> (npu/Madd_accum[255]_bb[7]_add_140_OUT_cy<3>)
+     MUXCY:CI->O           1   0.023   0.000  npu/Madd_accum[255]_bb[7]_add_140_OUT_cy<4> (npu/Madd_accum[255]_bb[7]_add_140_OUT_cy<4>)
+     MUXCY:CI->O           1   0.023   0.000  npu/Madd_accum[255]_bb[7]_add_140_OUT_cy<5> (npu/Madd_accum[255]_bb[7]_add_140_OUT_cy<5>)
+     MUXCY:CI->O           1   0.023   0.000  npu/Madd_accum[255]_bb[7]_add_140_OUT_cy<6> (npu/Madd_accum[255]_bb[7]_add_140_OUT_cy<6>)
+     XORCY:CI->O           3   0.206   1.196  npu/Madd_accum[255]_bb[7]_add_140_OUT_xor<7> (npu/accum[255]_bb[7]_add_140_OUT<7>)
+     LUT5:I0->O            1   0.254   0.682  npu/Mmux_GND_19_o_accum[255]_mux_149_OUT124_SW0_SW0 (N176)
+     LUT6:I5->O            1   0.254   0.682  npu/Mmux_GND_19_o_accum[255]_mux_149_OUT124_SW0 (N163)
+     LUT6:I5->O            7   0.254   1.018  npu/Mmux_GND_19_o_accum[255]_mux_149_OUT124 (npu/Mmux_GND_19_o_accum[255]_mux_149_OUT12)
+     LUT5:I3->O            2   0.250   0.725  npu/state_wrdata<6>3 (npu/wrdata<6>)
+     RAMB16BWER:DIA0           0.300          npu/mem1/Mram_mem4
     ----------------------------------------
-    Total                     12.647ns (4.094ns logic, 8.553ns route)
-                                       (32.4% logic, 67.6% route)
+    Total                     12.782ns (3.751ns logic, 9.031ns route)
+                                       (29.3% logic, 70.7% route)
 
 =========================================================================
 Timing constraint: Default OFFSET IN BEFORE for Clock 'clk'
-  Total number of paths / destination ports: 623 / 596
+  Total number of paths / destination ports: 801 / 757
 -------------------------------------------------------------------------
-Offset:              7.325ns (Levels of Logic = 4)
+Offset:              7.719ns (Levels of Logic = 4)
   Source:            rst_n (PAD)
-  Destination:       npu/wbase_15 (FF)
+  Destination:       npu/obase_12 (FF)
   Destination Clock: clk rising
 
-  Data Path: rst_n to npu/wbase_15
+  Data Path: rst_n to npu/obase_12
                                 Gate     Net
     Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
     ----------------------------------------  ------------
-     IBUF:I->O            52   1.328   1.945  rst_n_IBUF (rst_n_IBUF)
-     LUT4:I2->O            2   0.250   0.726  npu/state__n14122 (npu/state__n14121)
-     LUT6:I5->O            1   0.254   1.112  npu/state__n14123 (npu/_n1412)
-     LUT5:I0->O           15   0.254   1.154  npu/_n1461_inv1 (npu/_n1461_inv)
-     FDE:CE                    0.302          npu/wbase_1
+     IBUF:I->O            63   1.328   1.922  rst_n_IBUF (rst_n_IBUF)
+     LUT4:I3->O            1   0.254   0.682  npu/state__n163721 (npu/state__n163721)
+     LUT5:I4->O            1   0.254   1.137  npu/state__n163722 (npu/state__n163722)
+     LUT6:I0->O           36   0.254   1.586  npu/_n1588_inv11_cepot (npu/_n1230_inv1_cepot)
+     FDE:CE                    0.302          npu/load_idx_0
     ----------------------------------------
-    Total                      7.325ns (2.388ns logic, 4.937ns route)
-                                       (32.6% logic, 67.4% route)
+    Total                      7.719ns (2.392ns logic, 5.327ns route)
+                                       (31.0% logic, 69.0% route)
 
 =========================================================================
 Timing constraint: Default OFFSET OUT AFTER for Clock 'clk'
@@ -1282,20 +1389,20 @@ Clock to Setup on destination clock clk
                | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
 Source Clock   |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
 ---------------+---------+---------+---------+---------+
-clk            |   12.647|         |         |         |
+clk            |   12.782|         |         |         |
 ---------------+---------+---------+---------+---------+
 
 =========================================================================
 
 
-Total REAL time to Xst completion: 13.00 secs
-Total CPU time to Xst completion: 12.35 secs
+Total REAL time to Xst completion: 33.00 secs
+Total CPU time to Xst completion: 32.22 secs
  
 --> 
 
-Total memory usage is 4537004 kilobytes
+Total memory usage is 4569572 kilobytes
 
 Number of errors   :    0 (   0 filtered)
-Number of warnings :  138 (   0 filtered)
-Number of infos    :   36 (   0 filtered)
+Number of warnings :  183 (   0 filtered)
+Number of infos    :   45 (   0 filtered)
 

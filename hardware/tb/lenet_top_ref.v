@@ -1,0 +1,354 @@
+`timescale 1ns/1ps
+module lenet_top_ref #(parameter BIASES_FILE = "../../software/data/biases.mem", SHIFTS_FILE = "../../software/data/shifts.mem")(input wire clk, rst, start, input wire image_we, input wire[9 : 0] image_addr, input wire[7 : 0] image_data, output reg busy, done, output reg[3 : 0] prediction, output wire mem_req, output wire[23 : 0] mem_addr, input wire mem_ready, mem_done, input wire[15 : 0] mem_data);
+
+    // Controller states: setup, weight loading, MAC scheduling, pooling and classification.
+    localparam IDLE = 0, SETUP = 1, CLEAR = 2, RUN = 3, STORE = 4, POOL = 5, ARGMAX = 6, FINISH = 7, FETCH = 8, POOL_B = 9, POOL_WRITE = 10, ARG_FETCH = 11;
+    reg[3 : 0] state;
+    localparam LOAD_REQ = 12, LOAD_WAIT = 13;
+    reg[8 : 0] load_idx;
+    assign mem_req =(state == LOAD_REQ);
+    assign mem_addr = {9'b0, wbase[15 : 1]} + load_idx;
+
+    // Layer geometry and tile traversal counters.
+    reg[2 : 0] layer;
+    reg[9 : 0] np, nk, p, t;
+    reg[7 : 0] oc, f;
+    reg[5 : 0] iw, ow, ks;
+    reg[10 : 0] plane;
+    reg[15 : 0] wb, wbase;
+    reg[7 : 0] bb;
+    reg[12 : 0] obase, pbase, kbase, kprev, channelbase, rowbase;
+    reg[5 : 0] px, kx, ky;
+    reg[1 : 0] s;
+    reg[10 : 0] pi, pool_count;
+    reg[5 : 0] poolx, pooly;
+    reg[12 : 0] poolbase;
+    reg[3 : 0] j;
+    reg src;
+    reg signed[7 : 0] best, poolmax;
+
+    // Local weight cache: 400 words hold two filters of up to 400 bytes each.
+    (* ram_style = "block" *) reg[15 : 0] weights[0 : 399];
+    reg signed[15 : 0] biases[0 : 235];
+    reg[4 : 0] shifts[0 : 4];
+    initial begin
+        $readmemh(BIASES_FILE, biases);
+        $readmemh(SHIFTS_FILE, shifts);
+    end
+    reg[9 : 0] wa0, wa1;
+    reg[15 : 0] word0, word1;
+    reg byte0, byte1;
+    wire[7 : 0] wd0 = byte0 ? word0[15 : 8] : word0[7 : 0];
+    wire[7 : 0] wd1 = byte1 ? word1[15 : 8] : word1[7 : 0];
+    always @ (posedge clk) if (state == LOAD_WAIT && mem_done) weights[load_idx] <= mem_data;
+    reg[1 : 0] av, wv;
+    reg[12 : 0] a0, a1, wraddr;
+    reg[7 : 0] wrdata;
+    reg re0, re1, we0, we1;
+    wire[7 : 0] m00, m01, m10, m11;
+    wire[7 : 0] rd0 = src ? m10 : m00, rd1 = src ? m11 : m01;
+    wire signed[7 : 0] pd0 = src ? m00 : m10, pd1 = src ? m01 : m11;
+    wire signed[7 : 0] pairmax =(pd0 > pd1) ? pd0 : pd1;
+    wire[15 : 0] ain = {rd1, rd0}, win = {wd1, wd0};
+    wire[63 : 0] accum;
+
+    // Fixed-point postprocessing: 16-bit wrapping bias addition, arithmetic shift, optional ReLU and INT8 saturation.
+    function[7 : 0] post;
+    input signed[15 : 0] a, b;
+    input[4 : 0] sh;
+    input relu;
+    reg signed[15 : 0] z;
+    begin
+        z = a + b;
+        z = z >>> sh;
+        if (relu && z < 0) post = 0;
+        else if (z > 127) post = 127;
+        else if (z < - 128) post = 8'h80;
+        else post = z[7 : 0];
+    end
+endfunction
+
+// Shared 2 x 2 output-stationary compute array.
+os_array_raw array_inst(.clk(clk),.rst(rst),.clear(state == CLEAR),.en(state == RUN),.ain(ain),.win(win),.av(av),.wv(wv),.accum(accum));
+feature_ram #(.DEPTH(1176),.AW(11)) mem0(.clk(clk),.re(re0),.a0(a0),.a1(a1),.q0(m00),.q1(m01),.we(we0),.wa(wraddr),.d(wrdata));
+feature_ram #(.DEPTH(4704),.AW(13)) mem1(.clk(clk),.re(re1),.a0(a0),.a1(a1),.q0(m10),.q1(m11),.we(we1),.wa(wraddr),.d(wrdata));
+
+// Combinational address and control generation.
+always @ * begin
+    wa0 = 0;
+    wa1 = 0;
+    if (t < nk && f < oc) wa0 = t;
+    if (t != 0 && t <= nk && f + 1 < oc) wa1 = nk + t - 1;
+end
+always @ (posedge clk) if (state == FETCH) begin
+    word0 <= weights[wa0[9 : 1]];
+    word1 <= weights[wa1[9 : 1]];
+    byte0 <= wa0[0];
+    byte1 <= wa1[0];
+    wv[0] <= t < nk && f < oc;
+    wv[1] <= t != 0 && t <= nk && f + 1 < oc;
+    av[0] <= t < nk && p < np;
+    av[1] <= t != 0 && t <= nk && p + 1 < np;
+end
+always @ * begin
+    a0 = 0;
+    a1 = 0;
+    wraddr = 0;
+    wrdata = 0;
+    re0 = 0;
+    re1 = 0;
+    we0 = 0;
+    we1 = 0;
+    case (state)
+        IDLE : begin
+            we0 = image_we;
+            wraddr = {3'b0, image_addr};
+            wrdata = image_data;
+        end
+        FETCH : begin
+            a0 = pbase + kbase;
+            a1 = pbase + 1 + kprev;
+            re0 = ! src;
+            re1 = src;
+        end
+        STORE : if (p + s[1] < np && f + s[0] < oc) begin
+            wraddr = obase +(s[0] ? np : 0) + p + s[1];
+            wrdata = post(accum[s * 16 +: 16], biases[bb + f + s[0]], shifts[layer], layer != 4);
+            we0 = src;
+            we1 = ! src;
+        end
+        POOL, POOL_B : begin
+            a0 = poolbase +((state == POOL_B) ? ow : 0);
+            a1 = a0 + 1;
+            re0 = src;
+            re1 = ! src;
+        end
+        POOL_WRITE : begin
+            wraddr = pi;
+            wrdata =(poolmax > pairmax) ? poolmax : pairmax;
+            we0 = ! src;
+            we1 = src;
+        end
+        ARG_FETCH : begin
+            a0 = j;
+            re0 = src;
+            re1 = ! src;
+        end
+        default : begin
+        end
+    endcase
+    if (rst) begin
+        we0 = 0;
+        we1 = 0;
+    end
+end
+always @ (posedge clk) begin
+    if (rst) begin
+        state <= IDLE;
+        busy <= 0;
+        done <= 0;
+        prediction <= 0;
+        layer <= 0;
+        src <= 0;
+    end else begin
+        done <= 0;
+        case (state)
+            IDLE : if (start) begin
+                busy <= 1;
+                layer <= 0;
+                src <= 0;
+                state <= SETUP;
+            end
+            SETUP : begin
+                p <= 0;
+                f <= 0;
+                pbase <= 0;
+                px <= 0;
+                obase <= 0;
+                case (layer)
+                    0 : begin
+                        iw <= 32;
+                        ow <= 28;
+                        ks <= 5;
+                        plane <= 1024;
+                        np <= 784;
+                        nk <= 25;
+                        oc <= 6;
+                        wb <= 0;
+                        wbase <= 0;
+                        bb <= 0;
+                        pool_count <= 1176;
+                    end
+                    1 : begin
+                        iw <= 14;
+                        ow <= 10;
+                        ks <= 5;
+                        plane <= 196;
+                        np <= 100;
+                        nk <= 150;
+                        oc <= 16;
+                        wb <= 150;
+                        wbase <= 150;
+                        bb <= 6;
+                        pool_count <= 400;
+                    end
+                    2 : begin
+                        iw <= 1;
+                        ow <= 1;
+                        ks <= 1;
+                        plane <= 1;
+                        np <= 1;
+                        nk <= 400;
+                        oc <= 120;
+                        wb <= 2550;
+                        wbase <= 2550;
+                        bb <= 22;
+                    end
+                    3 : begin
+                        iw <= 1;
+                        ow <= 1;
+                        ks <= 1;
+                        plane <= 1;
+                        np <= 1;
+                        nk <= 120;
+                        oc <= 84;
+                        wb <= 50550;
+                        wbase <= 50550;
+                        bb <= 142;
+                    end
+                    4 : begin
+                        iw <= 1;
+                        ow <= 1;
+                        ks <= 1;
+                        plane <= 1;
+                        np <= 1;
+                        nk <= 84;
+                        oc <= 10;
+                        wb <= 60630;
+                        wbase <= 60630;
+                        bb <= 226;
+                    end
+                endcase
+                load_idx <= 0;
+                state <= LOAD_REQ;
+            end
+            LOAD_REQ : if (mem_ready) state <= LOAD_WAIT;
+            LOAD_WAIT : if (mem_done) begin
+                if (load_idx == nk - 1) state <= CLEAR;
+                else begin
+                    load_idx <= load_idx + 1;
+                    state <= LOAD_REQ;
+                end
+            end
+            CLEAR : begin
+                t <= 0;
+                kbase <= 0;
+                kprev <= 0;
+                channelbase <= 0;
+                rowbase <= 0;
+                kx <= 0;
+                ky <= 0;
+                state <= FETCH;
+            end
+            FETCH : state <= RUN;
+            RUN : if (t == nk + 1) begin
+                s <= 0;
+                state <= STORE;
+            end else begin
+                t <= t + 1;
+                kprev <= kbase;
+                if (kx + 1 < ks) begin
+                    kx <= kx + 1;
+                    kbase <= kbase + 1;
+                end else begin
+                    kx <= 0;
+                    if (ky + 1 < ks) begin
+                        ky <= ky + 1;
+                        rowbase <= rowbase + iw;
+                        kbase <= rowbase + iw;
+                    end else begin
+                        ky <= 0;
+                        channelbase <= channelbase + plane;
+                        rowbase <= channelbase + plane;
+                        kbase <= channelbase + plane;
+                    end
+                end
+                state <= FETCH;
+            end
+            STORE : if (s != 3) s <= s + 1;
+            else if (p + 2 < np) begin
+                p <= p + 2;
+                if (px + 2 >= ow) begin
+                    px <= 0;
+                    pbase <= pbase + iw - ow + 2;
+                end else begin
+                    px <= px + 2;
+                    pbase <= pbase + 2;
+                end
+                state <= CLEAR;
+            end else if (f + 2 < oc) begin
+                p <= 0;
+                px <= 0;
+                pbase <= 0;
+                f <= f + 2;
+                wbase <= wbase + nk + nk;
+                obase <= obase + np + np;
+                load_idx <= 0;
+                state <= LOAD_REQ;
+            end else if (layer < 2) begin
+                pi <= 0;
+                poolbase <= 0;
+                poolx <= 0;
+                pooly <= 0;
+                state <= POOL;
+            end else if (layer == 4) begin
+                j <= 0;
+                best <= 8'h80;
+                prediction <= 0;
+                state <= ARG_FETCH;
+            end else begin
+                src <= ! src;
+                layer <= layer + 1;
+                state <= SETUP;
+            end
+            POOL : state <= POOL_B;
+            POOL_B : begin
+                poolmax <= pairmax;
+                state <= POOL_WRITE;
+            end
+            POOL_WRITE : if (pi == pool_count - 1) begin
+                layer <= layer + 1;
+                state <= SETUP;
+            end else begin
+                pi <= pi + 1;
+                if (poolx + 2 >= ow) begin
+                    poolx <= 0;
+                    poolbase <= poolbase + ow + 2;
+                end else begin
+                    poolx <= poolx + 2;
+                    poolbase <= poolbase + 2;
+                end
+                state <= POOL;
+            end
+            ARG_FETCH : state <= ARGMAX;
+            ARGMAX : begin
+                if (j == 0 || pd0 > best) begin
+                    best <= pd0;
+                    prediction <= j;
+                end
+                if (j == 9) state <= FINISH;
+                else begin
+                    j <= j + 1;
+                    state <= ARG_FETCH;
+                end
+            end
+            FINISH : begin
+                busy <= 0;
+                done <= 1;
+                state <= IDLE;
+            end
+            default : state <= IDLE;
+        endcase
+    end
+end
+endmodule

@@ -29,421 +29,19 @@ INFO:Timing:3339 - The clock-to-out numbers in this timing report are based on
 Timing constraint: TS_sys_clk = PERIOD TIMEGRP "sys_clk" 20 ns HIGH 50%;
 For more information, see Period Analysis in the Timing Closure User Guide (UG612).
 
- 3160750 paths analyzed, 3016 endpoints analyzed, 0 failing endpoints
+ 3694988 paths analyzed, 3423 endpoints analyzed, 0 failing endpoints
  0 timing errors detected. (0 setup errors, 0 hold errors, 0 component switching limit errors)
- Minimum period is  12.681ns.
+ Minimum period is  14.405ns.
 --------------------------------------------------------------------------------
 
-Paths for end point npu/mem0/Mram_mem (RAMB16_X0Y16.DIA1), 220412 paths
+Paths for end point npu/mem1/Mram_mem1 (RAMB16_X0Y20.DIA0), 207616 paths
 --------------------------------------------------------------------------------
-Slack (setup path):     7.319ns (requirement - (data path - clock path skew + uncertainty))
-  Source:               npu/nk_5 (FF)
-  Destination:          npu/mem0/Mram_mem (RAM)
-  Requirement:          20.000ns
-  Data Path Delay:      12.667ns (Levels of Logic = 11)
-  Clock Path Skew:      0.021ns (0.644 - 0.623)
-  Source Clock:         clk_IBUF_BUFG rising at 0.000ns
-  Destination Clock:    clk_IBUF_BUFG rising at 20.000ns
-  Clock Uncertainty:    0.035ns
-
-  Clock Uncertainty:          0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
-    Total System Jitter (TSJ):  0.070ns
-    Total Input Jitter (TIJ):   0.000ns
-    Discrete Jitter (DJ):       0.000ns
-    Phase Error (PE):           0.000ns
-
-  Maximum Data Path at Slow Process Corner: npu/nk_5 to npu/mem0/Mram_mem
-    Location             Delay type         Delay(ns)  Physical Resource
-                                                       Logical Resource(s)
-    -------------------------------------------------  -------------------
-    SLICE_X12Y34.BQ      Tcko                  0.525   npu/nk<7>
-                                                       npu/nk_5
-    SLICE_X16Y39.C4      net (fanout=10)       1.105   npu/nk<5>
-    SLICE_X16Y39.COUT    Topcyc                0.328   npu/Madd_bb[7]_GND_19_o_add_64_OUT_Madd_cy<4>
-                                                       npu/Madd_bb[7]_GND_19_o_add_64_OUT_Madd_lut<3>
-                                                       npu/Madd_bb[7]_GND_19_o_add_64_OUT_Madd_cy<4>
-    SLICE_X16Y40.CIN     net (fanout=1)        0.082   npu/Madd_bb[7]_GND_19_o_add_64_OUT_Madd_cy<4>
-    SLICE_X16Y40.AMUX    Tcina                 0.220   npu/bb[7]_GND_19_o_add_64_OUT<7>
-                                                       npu/Madd_bb[7]_GND_19_o_add_64_OUT_Madd_xor<7>
-    SLICE_X12Y37.A1      net (fanout=44)       1.637   npu/bb[7]_GND_19_o_add_64_OUT<5>
-    SLICE_X12Y37.BMUX    Topab                 0.456   npu/n0810<1>
-                                                       npu_Mram_biases21
-                                                       npu_Mram_biases2_f7
-                                                       npu_Mram_biases2_f8
-    SLICE_X8Y38.BX       net (fanout=2)        1.195   npu/n0810<1>
-    SLICE_X8Y38.COUT     Tbxcy                 0.156   npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<3>
-                                                       npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<3>
-    SLICE_X8Y39.CIN      net (fanout=1)        0.003   npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<3>
-    SLICE_X8Y39.COUT     Tbyp                  0.093   npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<7>
-                                                       npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<7>
-    SLICE_X8Y40.CIN      net (fanout=1)        0.082   npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<7>
-    SLICE_X8Y40.COUT     Tbyp                  0.093   npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<11>
-                                                       npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<11>
-    SLICE_X8Y41.CIN      net (fanout=1)        0.003   npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<11>
-    SLICE_X8Y41.DMUX     Tcind                 0.320   npu/array_inst/GEN_ROW[0].GEN_COL[0].pe_inst/avo
-                                                       npu/Madd_accum[63]_bb[7]_add_68_OUT_xor<15>
-    SLICE_X6Y39.B1       net (fanout=27)       1.414   npu/Sh351
-    SLICE_X6Y39.B        Tilo                  0.235   npu/state_wrdata<1>
-                                                       npu/state_wrdata<1>1
-    SLICE_X6Y39.D1       net (fanout=3)        0.561   npu/state_wrdata<1>
-    SLICE_X6Y39.CMUX     Topdc                 0.402   npu/state_wrdata<1>
-                                                       npu/Mmux_GND_19_o_accum[63]_mux_77_OUT124_SW10_F
-                                                       npu/Mmux_GND_19_o_accum[63]_mux_77_OUT124_SW10
-    SLICE_X5Y38.A2       net (fanout=1)        1.561   N180
-    SLICE_X5Y38.A        Tilo                  0.259   npu/Sh365
-                                                       npu/state_wrdata<1>2
-    SLICE_X5Y38.B6       net (fanout=1)        0.143   npu/state_wrdata<1>1
-    SLICE_X5Y38.B        Tilo                  0.259   npu/Sh365
-                                                       npu/state_wrdata<1>3
-    RAMB16_X0Y16.DIA1    net (fanout=2)        1.235   npu/wrdata<1>
-    RAMB16_X0Y16.CLKA    Trdck_DIA             0.300   npu/mem0/Mram_mem
-                                                       npu/mem0/Mram_mem
-    -------------------------------------------------  ---------------------------
-    Total                                     12.667ns (3.646ns logic, 9.021ns route)
-                                                       (28.8% logic, 71.2% route)
-
---------------------------------------------------------------------------------
-Slack (setup path):     7.377ns (requirement - (data path - clock path skew + uncertainty))
-  Source:               npu/nk_5 (FF)
-  Destination:          npu/mem0/Mram_mem (RAM)
-  Requirement:          20.000ns
-  Data Path Delay:      12.609ns (Levels of Logic = 11)
-  Clock Path Skew:      0.021ns (0.644 - 0.623)
-  Source Clock:         clk_IBUF_BUFG rising at 0.000ns
-  Destination Clock:    clk_IBUF_BUFG rising at 20.000ns
-  Clock Uncertainty:    0.035ns
-
-  Clock Uncertainty:          0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
-    Total System Jitter (TSJ):  0.070ns
-    Total Input Jitter (TIJ):   0.000ns
-    Discrete Jitter (DJ):       0.000ns
-    Phase Error (PE):           0.000ns
-
-  Maximum Data Path at Slow Process Corner: npu/nk_5 to npu/mem0/Mram_mem
-    Location             Delay type         Delay(ns)  Physical Resource
-                                                       Logical Resource(s)
-    -------------------------------------------------  -------------------
-    SLICE_X12Y34.BQ      Tcko                  0.525   npu/nk<7>
-                                                       npu/nk_5
-    SLICE_X16Y39.CX      net (fanout=10)       1.258   npu/nk<5>
-    SLICE_X16Y39.COUT    Tcxcy                 0.117   npu/Madd_bb[7]_GND_19_o_add_64_OUT_Madd_cy<4>
-                                                       npu/Madd_bb[7]_GND_19_o_add_64_OUT_Madd_cy<4>
-    SLICE_X16Y40.CIN     net (fanout=1)        0.082   npu/Madd_bb[7]_GND_19_o_add_64_OUT_Madd_cy<4>
-    SLICE_X16Y40.AMUX    Tcina                 0.220   npu/bb[7]_GND_19_o_add_64_OUT<7>
-                                                       npu/Madd_bb[7]_GND_19_o_add_64_OUT_Madd_xor<7>
-    SLICE_X12Y37.A1      net (fanout=44)       1.637   npu/bb[7]_GND_19_o_add_64_OUT<5>
-    SLICE_X12Y37.BMUX    Topab                 0.456   npu/n0810<1>
-                                                       npu_Mram_biases21
-                                                       npu_Mram_biases2_f7
-                                                       npu_Mram_biases2_f8
-    SLICE_X8Y38.BX       net (fanout=2)        1.195   npu/n0810<1>
-    SLICE_X8Y38.COUT     Tbxcy                 0.156   npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<3>
-                                                       npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<3>
-    SLICE_X8Y39.CIN      net (fanout=1)        0.003   npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<3>
-    SLICE_X8Y39.COUT     Tbyp                  0.093   npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<7>
-                                                       npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<7>
-    SLICE_X8Y40.CIN      net (fanout=1)        0.082   npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<7>
-    SLICE_X8Y40.COUT     Tbyp                  0.093   npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<11>
-                                                       npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<11>
-    SLICE_X8Y41.CIN      net (fanout=1)        0.003   npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<11>
-    SLICE_X8Y41.DMUX     Tcind                 0.320   npu/array_inst/GEN_ROW[0].GEN_COL[0].pe_inst/avo
-                                                       npu/Madd_accum[63]_bb[7]_add_68_OUT_xor<15>
-    SLICE_X6Y39.B1       net (fanout=27)       1.414   npu/Sh351
-    SLICE_X6Y39.B        Tilo                  0.235   npu/state_wrdata<1>
-                                                       npu/state_wrdata<1>1
-    SLICE_X6Y39.D1       net (fanout=3)        0.561   npu/state_wrdata<1>
-    SLICE_X6Y39.CMUX     Topdc                 0.402   npu/state_wrdata<1>
-                                                       npu/Mmux_GND_19_o_accum[63]_mux_77_OUT124_SW10_F
-                                                       npu/Mmux_GND_19_o_accum[63]_mux_77_OUT124_SW10
-    SLICE_X5Y38.A2       net (fanout=1)        1.561   N180
-    SLICE_X5Y38.A        Tilo                  0.259   npu/Sh365
-                                                       npu/state_wrdata<1>2
-    SLICE_X5Y38.B6       net (fanout=1)        0.143   npu/state_wrdata<1>1
-    SLICE_X5Y38.B        Tilo                  0.259   npu/Sh365
-                                                       npu/state_wrdata<1>3
-    RAMB16_X0Y16.DIA1    net (fanout=2)        1.235   npu/wrdata<1>
-    RAMB16_X0Y16.CLKA    Trdck_DIA             0.300   npu/mem0/Mram_mem
-                                                       npu/mem0/Mram_mem
-    -------------------------------------------------  ---------------------------
-    Total                                     12.609ns (3.435ns logic, 9.174ns route)
-                                                       (27.2% logic, 72.8% route)
-
---------------------------------------------------------------------------------
-Slack (setup path):     7.489ns (requirement - (data path - clock path skew + uncertainty))
-  Source:               npu/nk_5 (FF)
-  Destination:          npu/mem0/Mram_mem (RAM)
-  Requirement:          20.000ns
-  Data Path Delay:      12.497ns (Levels of Logic = 11)
-  Clock Path Skew:      0.021ns (0.644 - 0.623)
-  Source Clock:         clk_IBUF_BUFG rising at 0.000ns
-  Destination Clock:    clk_IBUF_BUFG rising at 20.000ns
-  Clock Uncertainty:    0.035ns
-
-  Clock Uncertainty:          0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
-    Total System Jitter (TSJ):  0.070ns
-    Total Input Jitter (TIJ):   0.000ns
-    Discrete Jitter (DJ):       0.000ns
-    Phase Error (PE):           0.000ns
-
-  Maximum Data Path at Slow Process Corner: npu/nk_5 to npu/mem0/Mram_mem
-    Location             Delay type         Delay(ns)  Physical Resource
-                                                       Logical Resource(s)
-    -------------------------------------------------  -------------------
-    SLICE_X12Y34.BQ      Tcko                  0.525   npu/nk<7>
-                                                       npu/nk_5
-    SLICE_X16Y39.C4      net (fanout=10)       1.105   npu/nk<5>
-    SLICE_X16Y39.COUT    Topcyc                0.328   npu/Madd_bb[7]_GND_19_o_add_64_OUT_Madd_cy<4>
-                                                       npu/Madd_bb[7]_GND_19_o_add_64_OUT_Madd_lut<3>
-                                                       npu/Madd_bb[7]_GND_19_o_add_64_OUT_Madd_cy<4>
-    SLICE_X16Y40.CIN     net (fanout=1)        0.082   npu/Madd_bb[7]_GND_19_o_add_64_OUT_Madd_cy<4>
-    SLICE_X16Y40.AMUX    Tcina                 0.220   npu/bb[7]_GND_19_o_add_64_OUT<7>
-                                                       npu/Madd_bb[7]_GND_19_o_add_64_OUT_Madd_xor<7>
-    SLICE_X12Y37.A1      net (fanout=44)       1.637   npu/bb[7]_GND_19_o_add_64_OUT<5>
-    SLICE_X12Y37.BMUX    Topab                 0.456   npu/n0810<1>
-                                                       npu_Mram_biases21
-                                                       npu_Mram_biases2_f7
-                                                       npu_Mram_biases2_f8
-    SLICE_X8Y38.BX       net (fanout=2)        1.195   npu/n0810<1>
-    SLICE_X8Y38.COUT     Tbxcy                 0.156   npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<3>
-                                                       npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<3>
-    SLICE_X8Y39.CIN      net (fanout=1)        0.003   npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<3>
-    SLICE_X8Y39.COUT     Tbyp                  0.093   npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<7>
-                                                       npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<7>
-    SLICE_X8Y40.CIN      net (fanout=1)        0.082   npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<7>
-    SLICE_X8Y40.COUT     Tbyp                  0.093   npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<11>
-                                                       npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<11>
-    SLICE_X8Y41.CIN      net (fanout=1)        0.003   npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<11>
-    SLICE_X8Y41.DMUX     Tcind                 0.320   npu/array_inst/GEN_ROW[0].GEN_COL[0].pe_inst/avo
-                                                       npu/Madd_accum[63]_bb[7]_add_68_OUT_xor<15>
-    SLICE_X5Y39.C5       net (fanout=27)       1.248   npu/Sh351
-    SLICE_X5Y39.C        Tilo                  0.259   npu/state_wrdata<6>
-                                                       npu/Sh3641
-    SLICE_X6Y39.CX       net (fanout=7)        0.743   npu/Sh364
-    SLICE_X6Y39.CMUX     Tcxc                  0.192   npu/state_wrdata<1>
-                                                       npu/Mmux_GND_19_o_accum[63]_mux_77_OUT124_SW10
-    SLICE_X5Y38.A2       net (fanout=1)        1.561   N180
-    SLICE_X5Y38.A        Tilo                  0.259   npu/Sh365
-                                                       npu/state_wrdata<1>2
-    SLICE_X5Y38.B6       net (fanout=1)        0.143   npu/state_wrdata<1>1
-    SLICE_X5Y38.B        Tilo                  0.259   npu/Sh365
-                                                       npu/state_wrdata<1>3
-    RAMB16_X0Y16.DIA1    net (fanout=2)        1.235   npu/wrdata<1>
-    RAMB16_X0Y16.CLKA    Trdck_DIA             0.300   npu/mem0/Mram_mem
-                                                       npu/mem0/Mram_mem
-    -------------------------------------------------  ---------------------------
-    Total                                     12.497ns (3.460ns logic, 9.037ns route)
-                                                       (27.7% logic, 72.3% route)
-
---------------------------------------------------------------------------------
-
-Paths for end point npu/mem1/Mram_mem3 (RAMB16_X0Y12.DIA1), 236324 paths
---------------------------------------------------------------------------------
-Slack (setup path):     7.723ns (requirement - (data path - clock path skew + uncertainty))
-  Source:               npu/nk_5 (FF)
-  Destination:          npu/mem1/Mram_mem3 (RAM)
-  Requirement:          20.000ns
-  Data Path Delay:      12.248ns (Levels of Logic = 11)
-  Clock Path Skew:      0.006ns (0.722 - 0.716)
-  Source Clock:         clk_IBUF_BUFG rising at 0.000ns
-  Destination Clock:    clk_IBUF_BUFG rising at 20.000ns
-  Clock Uncertainty:    0.035ns
-
-  Clock Uncertainty:          0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
-    Total System Jitter (TSJ):  0.070ns
-    Total Input Jitter (TIJ):   0.000ns
-    Discrete Jitter (DJ):       0.000ns
-    Phase Error (PE):           0.000ns
-
-  Maximum Data Path at Slow Process Corner: npu/nk_5 to npu/mem1/Mram_mem3
-    Location             Delay type         Delay(ns)  Physical Resource
-                                                       Logical Resource(s)
-    -------------------------------------------------  -------------------
-    SLICE_X12Y34.BQ      Tcko                  0.525   npu/nk<7>
-                                                       npu/nk_5
-    SLICE_X16Y39.C4      net (fanout=10)       1.105   npu/nk<5>
-    SLICE_X16Y39.COUT    Topcyc                0.328   npu/Madd_bb[7]_GND_19_o_add_64_OUT_Madd_cy<4>
-                                                       npu/Madd_bb[7]_GND_19_o_add_64_OUT_Madd_lut<3>
-                                                       npu/Madd_bb[7]_GND_19_o_add_64_OUT_Madd_cy<4>
-    SLICE_X16Y40.CIN     net (fanout=1)        0.082   npu/Madd_bb[7]_GND_19_o_add_64_OUT_Madd_cy<4>
-    SLICE_X16Y40.AMUX    Tcina                 0.220   npu/bb[7]_GND_19_o_add_64_OUT<7>
-                                                       npu/Madd_bb[7]_GND_19_o_add_64_OUT_Madd_xor<7>
-    SLICE_X12Y37.A1      net (fanout=44)       1.637   npu/bb[7]_GND_19_o_add_64_OUT<5>
-    SLICE_X12Y37.BMUX    Topab                 0.456   npu/n0810<1>
-                                                       npu_Mram_biases21
-                                                       npu_Mram_biases2_f7
-                                                       npu_Mram_biases2_f8
-    SLICE_X8Y38.BX       net (fanout=2)        1.195   npu/n0810<1>
-    SLICE_X8Y38.COUT     Tbxcy                 0.156   npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<3>
-                                                       npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<3>
-    SLICE_X8Y39.CIN      net (fanout=1)        0.003   npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<3>
-    SLICE_X8Y39.COUT     Tbyp                  0.093   npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<7>
-                                                       npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<7>
-    SLICE_X8Y40.CIN      net (fanout=1)        0.082   npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<7>
-    SLICE_X8Y40.COUT     Tbyp                  0.093   npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<11>
-                                                       npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<11>
-    SLICE_X8Y41.CIN      net (fanout=1)        0.003   npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<11>
-    SLICE_X8Y41.DMUX     Tcind                 0.320   npu/array_inst/GEN_ROW[0].GEN_COL[0].pe_inst/avo
-                                                       npu/Madd_accum[63]_bb[7]_add_68_OUT_xor<15>
-    SLICE_X15Y37.C6      net (fanout=27)       1.051   npu/Sh351
-    SLICE_X15Y37.C       Tilo                  0.259   npu/_n1641_inv2
-                                                       npu/state_wrdata<0>2_SW0_SW3
-    SLICE_X8Y37.A5       net (fanout=1)        0.991   N165
-    SLICE_X8Y37.A        Tilo                  0.254   N163
-                                                       npu/state_wrdata<0>2
-    SLICE_X2Y33.A5       net (fanout=7)        1.299   npu/state_wrdata<0>2
-    SLICE_X2Y33.A        Tilo                  0.235   npu/wrdata<5>
-                                                       npu/state_wrdata<5>2
-    SLICE_X2Y33.B6       net (fanout=1)        0.143   npu/state_wrdata<5>1
-    SLICE_X2Y33.B        Tilo                  0.235   npu/wrdata<5>
-                                                       npu/state_wrdata<5>3
-    RAMB16_X0Y12.DIA1    net (fanout=2)        1.183   npu/wrdata<5>
-    RAMB16_X0Y12.CLKA    Trdck_DIA             0.300   npu/mem1/Mram_mem3
-                                                       npu/mem1/Mram_mem3
-    -------------------------------------------------  ---------------------------
-    Total                                     12.248ns (3.474ns logic, 8.774ns route)
-                                                       (28.4% logic, 71.6% route)
-
---------------------------------------------------------------------------------
-Slack (setup path):     7.774ns (requirement - (data path - clock path skew + uncertainty))
-  Source:               npu/nk_5 (FF)
-  Destination:          npu/mem1/Mram_mem3 (RAM)
-  Requirement:          20.000ns
-  Data Path Delay:      12.197ns (Levels of Logic = 11)
-  Clock Path Skew:      0.006ns (0.722 - 0.716)
-  Source Clock:         clk_IBUF_BUFG rising at 0.000ns
-  Destination Clock:    clk_IBUF_BUFG rising at 20.000ns
-  Clock Uncertainty:    0.035ns
-
-  Clock Uncertainty:          0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
-    Total System Jitter (TSJ):  0.070ns
-    Total Input Jitter (TIJ):   0.000ns
-    Discrete Jitter (DJ):       0.000ns
-    Phase Error (PE):           0.000ns
-
-  Maximum Data Path at Slow Process Corner: npu/nk_5 to npu/mem1/Mram_mem3
-    Location             Delay type         Delay(ns)  Physical Resource
-                                                       Logical Resource(s)
-    -------------------------------------------------  -------------------
-    SLICE_X12Y34.BQ      Tcko                  0.525   npu/nk<7>
-                                                       npu/nk_5
-    SLICE_X16Y39.C4      net (fanout=10)       1.105   npu/nk<5>
-    SLICE_X16Y39.COUT    Topcyc                0.328   npu/Madd_bb[7]_GND_19_o_add_64_OUT_Madd_cy<4>
-                                                       npu/Madd_bb[7]_GND_19_o_add_64_OUT_Madd_lut<3>
-                                                       npu/Madd_bb[7]_GND_19_o_add_64_OUT_Madd_cy<4>
-    SLICE_X16Y40.CIN     net (fanout=1)        0.082   npu/Madd_bb[7]_GND_19_o_add_64_OUT_Madd_cy<4>
-    SLICE_X16Y40.AMUX    Tcina                 0.220   npu/bb[7]_GND_19_o_add_64_OUT<7>
-                                                       npu/Madd_bb[7]_GND_19_o_add_64_OUT_Madd_xor<7>
-    SLICE_X12Y37.A1      net (fanout=44)       1.637   npu/bb[7]_GND_19_o_add_64_OUT<5>
-    SLICE_X12Y37.BMUX    Topab                 0.456   npu/n0810<1>
-                                                       npu_Mram_biases21
-                                                       npu_Mram_biases2_f7
-                                                       npu_Mram_biases2_f8
-    SLICE_X8Y38.BX       net (fanout=2)        1.195   npu/n0810<1>
-    SLICE_X8Y38.COUT     Tbxcy                 0.156   npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<3>
-                                                       npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<3>
-    SLICE_X8Y39.CIN      net (fanout=1)        0.003   npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<3>
-    SLICE_X8Y39.COUT     Tbyp                  0.093   npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<7>
-                                                       npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<7>
-    SLICE_X8Y40.CIN      net (fanout=1)        0.082   npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<7>
-    SLICE_X8Y40.COUT     Tbyp                  0.093   npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<11>
-                                                       npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<11>
-    SLICE_X8Y41.CIN      net (fanout=1)        0.003   npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<11>
-    SLICE_X8Y41.CMUX     Tcinc                 0.279   npu/array_inst/GEN_ROW[0].GEN_COL[0].pe_inst/avo
-                                                       npu/Madd_accum[63]_bb[7]_add_68_OUT_xor<15>
-    SLICE_X5Y38.C4       net (fanout=5)        0.888   npu/accum[63]_bb[7]_add_68_OUT<14>
-    SLICE_X5Y38.C        Tilo                  0.259   npu/Sh365
-                                                       npu/Sh3661
-    SLICE_X8Y37.A1       net (fanout=8)        1.144   npu/Sh366
-    SLICE_X8Y37.A        Tilo                  0.254   N163
-                                                       npu/state_wrdata<0>2
-    SLICE_X2Y33.A5       net (fanout=7)        1.299   npu/state_wrdata<0>2
-    SLICE_X2Y33.A        Tilo                  0.235   npu/wrdata<5>
-                                                       npu/state_wrdata<5>2
-    SLICE_X2Y33.B6       net (fanout=1)        0.143   npu/state_wrdata<5>1
-    SLICE_X2Y33.B        Tilo                  0.235   npu/wrdata<5>
-                                                       npu/state_wrdata<5>3
-    RAMB16_X0Y12.DIA1    net (fanout=2)        1.183   npu/wrdata<5>
-    RAMB16_X0Y12.CLKA    Trdck_DIA             0.300   npu/mem1/Mram_mem3
-                                                       npu/mem1/Mram_mem3
-    -------------------------------------------------  ---------------------------
-    Total                                     12.197ns (3.433ns logic, 8.764ns route)
-                                                       (28.1% logic, 71.9% route)
-
---------------------------------------------------------------------------------
-Slack (setup path):     7.781ns (requirement - (data path - clock path skew + uncertainty))
-  Source:               npu/nk_5 (FF)
-  Destination:          npu/mem1/Mram_mem3 (RAM)
-  Requirement:          20.000ns
-  Data Path Delay:      12.190ns (Levels of Logic = 11)
-  Clock Path Skew:      0.006ns (0.722 - 0.716)
-  Source Clock:         clk_IBUF_BUFG rising at 0.000ns
-  Destination Clock:    clk_IBUF_BUFG rising at 20.000ns
-  Clock Uncertainty:    0.035ns
-
-  Clock Uncertainty:          0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
-    Total System Jitter (TSJ):  0.070ns
-    Total Input Jitter (TIJ):   0.000ns
-    Discrete Jitter (DJ):       0.000ns
-    Phase Error (PE):           0.000ns
-
-  Maximum Data Path at Slow Process Corner: npu/nk_5 to npu/mem1/Mram_mem3
-    Location             Delay type         Delay(ns)  Physical Resource
-                                                       Logical Resource(s)
-    -------------------------------------------------  -------------------
-    SLICE_X12Y34.BQ      Tcko                  0.525   npu/nk<7>
-                                                       npu/nk_5
-    SLICE_X16Y39.CX      net (fanout=10)       1.258   npu/nk<5>
-    SLICE_X16Y39.COUT    Tcxcy                 0.117   npu/Madd_bb[7]_GND_19_o_add_64_OUT_Madd_cy<4>
-                                                       npu/Madd_bb[7]_GND_19_o_add_64_OUT_Madd_cy<4>
-    SLICE_X16Y40.CIN     net (fanout=1)        0.082   npu/Madd_bb[7]_GND_19_o_add_64_OUT_Madd_cy<4>
-    SLICE_X16Y40.AMUX    Tcina                 0.220   npu/bb[7]_GND_19_o_add_64_OUT<7>
-                                                       npu/Madd_bb[7]_GND_19_o_add_64_OUT_Madd_xor<7>
-    SLICE_X12Y37.A1      net (fanout=44)       1.637   npu/bb[7]_GND_19_o_add_64_OUT<5>
-    SLICE_X12Y37.BMUX    Topab                 0.456   npu/n0810<1>
-                                                       npu_Mram_biases21
-                                                       npu_Mram_biases2_f7
-                                                       npu_Mram_biases2_f8
-    SLICE_X8Y38.BX       net (fanout=2)        1.195   npu/n0810<1>
-    SLICE_X8Y38.COUT     Tbxcy                 0.156   npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<3>
-                                                       npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<3>
-    SLICE_X8Y39.CIN      net (fanout=1)        0.003   npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<3>
-    SLICE_X8Y39.COUT     Tbyp                  0.093   npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<7>
-                                                       npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<7>
-    SLICE_X8Y40.CIN      net (fanout=1)        0.082   npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<7>
-    SLICE_X8Y40.COUT     Tbyp                  0.093   npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<11>
-                                                       npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<11>
-    SLICE_X8Y41.CIN      net (fanout=1)        0.003   npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<11>
-    SLICE_X8Y41.DMUX     Tcind                 0.320   npu/array_inst/GEN_ROW[0].GEN_COL[0].pe_inst/avo
-                                                       npu/Madd_accum[63]_bb[7]_add_68_OUT_xor<15>
-    SLICE_X15Y37.C6      net (fanout=27)       1.051   npu/Sh351
-    SLICE_X15Y37.C       Tilo                  0.259   npu/_n1641_inv2
-                                                       npu/state_wrdata<0>2_SW0_SW3
-    SLICE_X8Y37.A5       net (fanout=1)        0.991   N165
-    SLICE_X8Y37.A        Tilo                  0.254   N163
-                                                       npu/state_wrdata<0>2
-    SLICE_X2Y33.A5       net (fanout=7)        1.299   npu/state_wrdata<0>2
-    SLICE_X2Y33.A        Tilo                  0.235   npu/wrdata<5>
-                                                       npu/state_wrdata<5>2
-    SLICE_X2Y33.B6       net (fanout=1)        0.143   npu/state_wrdata<5>1
-    SLICE_X2Y33.B        Tilo                  0.235   npu/wrdata<5>
-                                                       npu/state_wrdata<5>3
-    RAMB16_X0Y12.DIA1    net (fanout=2)        1.183   npu/wrdata<5>
-    RAMB16_X0Y12.CLKA    Trdck_DIA             0.300   npu/mem1/Mram_mem3
-                                                       npu/mem1/Mram_mem3
-    -------------------------------------------------  ---------------------------
-    Total                                     12.190ns (3.263ns logic, 8.927ns route)
-                                                       (26.8% logic, 73.2% route)
-
---------------------------------------------------------------------------------
-
-Paths for end point npu/mem1/Mram_mem1 (RAMB16_X0Y20.DIA1), 220412 paths
---------------------------------------------------------------------------------
-Slack (setup path):     7.727ns (requirement - (data path - clock path skew + uncertainty))
-  Source:               npu/nk_5 (FF)
+Slack (setup path):     5.595ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               npu/array_inst/GEN_ROW[2].GEN_COL[0].pe_inst/Mmac_product (DSP)
   Destination:          npu/mem1/Mram_mem1 (RAM)
   Requirement:          20.000ns
-  Data Path Delay:      12.250ns (Levels of Logic = 11)
-  Clock Path Skew:      0.012ns (0.635 - 0.623)
+  Data Path Delay:      14.282ns (Levels of Logic = 6)
+  Clock Path Skew:      -0.088ns (0.634 - 0.722)
   Source Clock:         clk_IBUF_BUFG rising at 0.000ns
   Destination Clock:    clk_IBUF_BUFG rising at 20.000ns
   Clock Uncertainty:    0.035ns
@@ -454,63 +52,45 @@ Slack (setup path):     7.727ns (requirement - (data path - clock path skew + un
     Discrete Jitter (DJ):       0.000ns
     Phase Error (PE):           0.000ns
 
-  Maximum Data Path at Slow Process Corner: npu/nk_5 to npu/mem1/Mram_mem1
+  Maximum Data Path at Slow Process Corner: npu/array_inst/GEN_ROW[2].GEN_COL[0].pe_inst/Mmac_product to npu/mem1/Mram_mem1
     Location             Delay type         Delay(ns)  Physical Resource
                                                        Logical Resource(s)
     -------------------------------------------------  -------------------
-    SLICE_X12Y34.BQ      Tcko                  0.525   npu/nk<7>
-                                                       npu/nk_5
-    SLICE_X16Y39.C4      net (fanout=10)       1.105   npu/nk<5>
-    SLICE_X16Y39.COUT    Topcyc                0.328   npu/Madd_bb[7]_GND_19_o_add_64_OUT_Madd_cy<4>
-                                                       npu/Madd_bb[7]_GND_19_o_add_64_OUT_Madd_lut<3>
-                                                       npu/Madd_bb[7]_GND_19_o_add_64_OUT_Madd_cy<4>
-    SLICE_X16Y40.CIN     net (fanout=1)        0.082   npu/Madd_bb[7]_GND_19_o_add_64_OUT_Madd_cy<4>
-    SLICE_X16Y40.AMUX    Tcina                 0.220   npu/bb[7]_GND_19_o_add_64_OUT<7>
-                                                       npu/Madd_bb[7]_GND_19_o_add_64_OUT_Madd_xor<7>
-    SLICE_X12Y37.A1      net (fanout=44)       1.637   npu/bb[7]_GND_19_o_add_64_OUT<5>
-    SLICE_X12Y37.BMUX    Topab                 0.456   npu/n0810<1>
-                                                       npu_Mram_biases21
-                                                       npu_Mram_biases2_f7
-                                                       npu_Mram_biases2_f8
-    SLICE_X8Y38.BX       net (fanout=2)        1.195   npu/n0810<1>
-    SLICE_X8Y38.COUT     Tbxcy                 0.156   npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<3>
-                                                       npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<3>
-    SLICE_X8Y39.CIN      net (fanout=1)        0.003   npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<3>
-    SLICE_X8Y39.COUT     Tbyp                  0.093   npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<7>
-                                                       npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<7>
-    SLICE_X8Y40.CIN      net (fanout=1)        0.082   npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<7>
-    SLICE_X8Y40.COUT     Tbyp                  0.093   npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<11>
-                                                       npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<11>
-    SLICE_X8Y41.CIN      net (fanout=1)        0.003   npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<11>
-    SLICE_X8Y41.DMUX     Tcind                 0.320   npu/array_inst/GEN_ROW[0].GEN_COL[0].pe_inst/avo
-                                                       npu/Madd_accum[63]_bb[7]_add_68_OUT_xor<15>
-    SLICE_X6Y39.B1       net (fanout=27)       1.414   npu/Sh351
-    SLICE_X6Y39.B        Tilo                  0.235   npu/state_wrdata<1>
-                                                       npu/state_wrdata<1>1
-    SLICE_X6Y39.D1       net (fanout=3)        0.561   npu/state_wrdata<1>
-    SLICE_X6Y39.CMUX     Topdc                 0.402   npu/state_wrdata<1>
-                                                       npu/Mmux_GND_19_o_accum[63]_mux_77_OUT124_SW10_F
-                                                       npu/Mmux_GND_19_o_accum[63]_mux_77_OUT124_SW10
-    SLICE_X5Y38.A2       net (fanout=1)        1.561   N180
-    SLICE_X5Y38.A        Tilo                  0.259   npu/Sh365
-                                                       npu/state_wrdata<1>2
-    SLICE_X5Y38.B6       net (fanout=1)        0.143   npu/state_wrdata<1>1
-    SLICE_X5Y38.B        Tilo                  0.259   npu/Sh365
-                                                       npu/state_wrdata<1>3
-    RAMB16_X0Y20.DIA1    net (fanout=2)        0.818   npu/wrdata<1>
+    DSP48_X0Y15.P13      Tdspcko_P_PREG        1.332   npu/array_inst/GEN_ROW[2].GEN_COL[0].pe_inst/Mmac_product
+                                                       npu/array_inst/GEN_ROW[2].GEN_COL[0].pe_inst/Mmac_product
+    SLICE_X9Y31.B2       net (fanout=1)        3.416   npu/Sh381
+    SLICE_X9Y31.B        Tilo                  0.259   npu/w_first<7>
+                                                       npu/Sh17414
+    SLICE_X9Y31.A5       net (fanout=1)        0.230   npu/Sh17414
+    SLICE_X9Y31.A        Tilo                  0.259   npu/w_first<7>
+                                                       npu/Sh17415
+    SLICE_X10Y21.B3      net (fanout=1)        2.274   npu/Sh1741
+    SLICE_X10Y21.DMUX    Topbd                 0.644   npu/Sh1999
+                                                       npu/Madd_accum[255]_bb[7]_add_140_OUT_lut<13>
+                                                       npu/Madd_accum[255]_bb[7]_add_140_OUT_xor<15>
+    SLICE_X13Y21.B4      net (fanout=14)       0.832   npu/Sh1999
+    SLICE_X13Y21.B       Tilo                  0.259   npu/Sh2013
+                                                       npu/Sh20131
+    SLICE_X12Y22.B4      net (fanout=2)        0.704   npu/Sh2013
+    SLICE_X12Y22.B       Tilo                  0.254   npu/wrdata<0>
+                                                       npu/state_wrdata<0>2
+    SLICE_X12Y22.D1      net (fanout=7)        0.613   npu/state_wrdata<0>2
+    SLICE_X12Y22.D       Tilo                  0.254   npu/wrdata<0>
+                                                       npu/state_wrdata<0>4
+    RAMB16_X0Y20.DIA0    net (fanout=2)        2.652   npu/wrdata<0>
     RAMB16_X0Y20.CLKA    Trdck_DIA             0.300   npu/mem1/Mram_mem1
                                                        npu/mem1/Mram_mem1
     -------------------------------------------------  ---------------------------
-    Total                                     12.250ns (3.646ns logic, 8.604ns route)
-                                                       (29.8% logic, 70.2% route)
+    Total                                     14.282ns (3.561ns logic, 10.721ns route)
+                                                       (24.9% logic, 75.1% route)
 
 --------------------------------------------------------------------------------
-Slack (setup path):     7.785ns (requirement - (data path - clock path skew + uncertainty))
-  Source:               npu/nk_5 (FF)
+Slack (setup path):     5.696ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               npu/array_inst/GEN_ROW[2].GEN_COL[0].pe_inst/Mmac_product (DSP)
   Destination:          npu/mem1/Mram_mem1 (RAM)
   Requirement:          20.000ns
-  Data Path Delay:      12.192ns (Levels of Logic = 11)
-  Clock Path Skew:      0.012ns (0.635 - 0.623)
+  Data Path Delay:      14.181ns (Levels of Logic = 6)
+  Clock Path Skew:      -0.088ns (0.634 - 0.722)
   Source Clock:         clk_IBUF_BUFG rising at 0.000ns
   Destination Clock:    clk_IBUF_BUFG rising at 20.000ns
   Clock Uncertainty:    0.035ns
@@ -521,62 +101,45 @@ Slack (setup path):     7.785ns (requirement - (data path - clock path skew + un
     Discrete Jitter (DJ):       0.000ns
     Phase Error (PE):           0.000ns
 
-  Maximum Data Path at Slow Process Corner: npu/nk_5 to npu/mem1/Mram_mem1
+  Maximum Data Path at Slow Process Corner: npu/array_inst/GEN_ROW[2].GEN_COL[0].pe_inst/Mmac_product to npu/mem1/Mram_mem1
     Location             Delay type         Delay(ns)  Physical Resource
                                                        Logical Resource(s)
     -------------------------------------------------  -------------------
-    SLICE_X12Y34.BQ      Tcko                  0.525   npu/nk<7>
-                                                       npu/nk_5
-    SLICE_X16Y39.CX      net (fanout=10)       1.258   npu/nk<5>
-    SLICE_X16Y39.COUT    Tcxcy                 0.117   npu/Madd_bb[7]_GND_19_o_add_64_OUT_Madd_cy<4>
-                                                       npu/Madd_bb[7]_GND_19_o_add_64_OUT_Madd_cy<4>
-    SLICE_X16Y40.CIN     net (fanout=1)        0.082   npu/Madd_bb[7]_GND_19_o_add_64_OUT_Madd_cy<4>
-    SLICE_X16Y40.AMUX    Tcina                 0.220   npu/bb[7]_GND_19_o_add_64_OUT<7>
-                                                       npu/Madd_bb[7]_GND_19_o_add_64_OUT_Madd_xor<7>
-    SLICE_X12Y37.A1      net (fanout=44)       1.637   npu/bb[7]_GND_19_o_add_64_OUT<5>
-    SLICE_X12Y37.BMUX    Topab                 0.456   npu/n0810<1>
-                                                       npu_Mram_biases21
-                                                       npu_Mram_biases2_f7
-                                                       npu_Mram_biases2_f8
-    SLICE_X8Y38.BX       net (fanout=2)        1.195   npu/n0810<1>
-    SLICE_X8Y38.COUT     Tbxcy                 0.156   npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<3>
-                                                       npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<3>
-    SLICE_X8Y39.CIN      net (fanout=1)        0.003   npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<3>
-    SLICE_X8Y39.COUT     Tbyp                  0.093   npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<7>
-                                                       npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<7>
-    SLICE_X8Y40.CIN      net (fanout=1)        0.082   npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<7>
-    SLICE_X8Y40.COUT     Tbyp                  0.093   npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<11>
-                                                       npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<11>
-    SLICE_X8Y41.CIN      net (fanout=1)        0.003   npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<11>
-    SLICE_X8Y41.DMUX     Tcind                 0.320   npu/array_inst/GEN_ROW[0].GEN_COL[0].pe_inst/avo
-                                                       npu/Madd_accum[63]_bb[7]_add_68_OUT_xor<15>
-    SLICE_X6Y39.B1       net (fanout=27)       1.414   npu/Sh351
-    SLICE_X6Y39.B        Tilo                  0.235   npu/state_wrdata<1>
-                                                       npu/state_wrdata<1>1
-    SLICE_X6Y39.D1       net (fanout=3)        0.561   npu/state_wrdata<1>
-    SLICE_X6Y39.CMUX     Topdc                 0.402   npu/state_wrdata<1>
-                                                       npu/Mmux_GND_19_o_accum[63]_mux_77_OUT124_SW10_F
-                                                       npu/Mmux_GND_19_o_accum[63]_mux_77_OUT124_SW10
-    SLICE_X5Y38.A2       net (fanout=1)        1.561   N180
-    SLICE_X5Y38.A        Tilo                  0.259   npu/Sh365
-                                                       npu/state_wrdata<1>2
-    SLICE_X5Y38.B6       net (fanout=1)        0.143   npu/state_wrdata<1>1
-    SLICE_X5Y38.B        Tilo                  0.259   npu/Sh365
-                                                       npu/state_wrdata<1>3
-    RAMB16_X0Y20.DIA1    net (fanout=2)        0.818   npu/wrdata<1>
+    DSP48_X0Y15.P13      Tdspcko_P_PREG        1.332   npu/array_inst/GEN_ROW[2].GEN_COL[0].pe_inst/Mmac_product
+                                                       npu/array_inst/GEN_ROW[2].GEN_COL[0].pe_inst/Mmac_product
+    SLICE_X9Y31.B2       net (fanout=1)        3.416   npu/Sh381
+    SLICE_X9Y31.B        Tilo                  0.259   npu/w_first<7>
+                                                       npu/Sh17414
+    SLICE_X9Y31.A5       net (fanout=1)        0.230   npu/Sh17414
+    SLICE_X9Y31.A        Tilo                  0.259   npu/w_first<7>
+                                                       npu/Sh17415
+    SLICE_X10Y21.B3      net (fanout=1)        2.274   npu/Sh1741
+    SLICE_X10Y21.DMUX    Topbd                 0.644   npu/Sh1999
+                                                       npu/Madd_accum[255]_bb[7]_add_140_OUT_lut<13>
+                                                       npu/Madd_accum[255]_bb[7]_add_140_OUT_xor<15>
+    SLICE_X13Y20.A1      net (fanout=14)       1.077   npu/Sh1999
+    SLICE_X13Y20.A       Tilo                  0.259   npu/state_wrdata<0>
+                                                       npu/state_wrdata<0>2_SW0
+    SLICE_X12Y22.B6      net (fanout=1)        0.358   N49
+    SLICE_X12Y22.B       Tilo                  0.254   npu/wrdata<0>
+                                                       npu/state_wrdata<0>2
+    SLICE_X12Y22.D1      net (fanout=7)        0.613   npu/state_wrdata<0>2
+    SLICE_X12Y22.D       Tilo                  0.254   npu/wrdata<0>
+                                                       npu/state_wrdata<0>4
+    RAMB16_X0Y20.DIA0    net (fanout=2)        2.652   npu/wrdata<0>
     RAMB16_X0Y20.CLKA    Trdck_DIA             0.300   npu/mem1/Mram_mem1
                                                        npu/mem1/Mram_mem1
     -------------------------------------------------  ---------------------------
-    Total                                     12.192ns (3.435ns logic, 8.757ns route)
-                                                       (28.2% logic, 71.8% route)
+    Total                                     14.181ns (3.561ns logic, 10.620ns route)
+                                                       (25.1% logic, 74.9% route)
 
 --------------------------------------------------------------------------------
-Slack (setup path):     7.897ns (requirement - (data path - clock path skew + uncertainty))
-  Source:               npu/nk_5 (FF)
+Slack (setup path):     5.744ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               npu/array_inst/GEN_ROW[2].GEN_COL[0].pe_inst/Mmac_product (DSP)
   Destination:          npu/mem1/Mram_mem1 (RAM)
   Requirement:          20.000ns
-  Data Path Delay:      12.080ns (Levels of Logic = 11)
-  Clock Path Skew:      0.012ns (0.635 - 0.623)
+  Data Path Delay:      14.133ns (Levels of Logic = 6)
+  Clock Path Skew:      -0.088ns (0.634 - 0.722)
   Source Clock:         clk_IBUF_BUFG rising at 0.000ns
   Destination Clock:    clk_IBUF_BUFG rising at 20.000ns
   Clock Uncertainty:    0.035ns
@@ -587,138 +150,427 @@ Slack (setup path):     7.897ns (requirement - (data path - clock path skew + un
     Discrete Jitter (DJ):       0.000ns
     Phase Error (PE):           0.000ns
 
-  Maximum Data Path at Slow Process Corner: npu/nk_5 to npu/mem1/Mram_mem1
+  Maximum Data Path at Slow Process Corner: npu/array_inst/GEN_ROW[2].GEN_COL[0].pe_inst/Mmac_product to npu/mem1/Mram_mem1
     Location             Delay type         Delay(ns)  Physical Resource
                                                        Logical Resource(s)
     -------------------------------------------------  -------------------
-    SLICE_X12Y34.BQ      Tcko                  0.525   npu/nk<7>
-                                                       npu/nk_5
-    SLICE_X16Y39.C4      net (fanout=10)       1.105   npu/nk<5>
-    SLICE_X16Y39.COUT    Topcyc                0.328   npu/Madd_bb[7]_GND_19_o_add_64_OUT_Madd_cy<4>
-                                                       npu/Madd_bb[7]_GND_19_o_add_64_OUT_Madd_lut<3>
-                                                       npu/Madd_bb[7]_GND_19_o_add_64_OUT_Madd_cy<4>
-    SLICE_X16Y40.CIN     net (fanout=1)        0.082   npu/Madd_bb[7]_GND_19_o_add_64_OUT_Madd_cy<4>
-    SLICE_X16Y40.AMUX    Tcina                 0.220   npu/bb[7]_GND_19_o_add_64_OUT<7>
-                                                       npu/Madd_bb[7]_GND_19_o_add_64_OUT_Madd_xor<7>
-    SLICE_X12Y37.A1      net (fanout=44)       1.637   npu/bb[7]_GND_19_o_add_64_OUT<5>
-    SLICE_X12Y37.BMUX    Topab                 0.456   npu/n0810<1>
-                                                       npu_Mram_biases21
-                                                       npu_Mram_biases2_f7
-                                                       npu_Mram_biases2_f8
-    SLICE_X8Y38.BX       net (fanout=2)        1.195   npu/n0810<1>
-    SLICE_X8Y38.COUT     Tbxcy                 0.156   npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<3>
-                                                       npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<3>
-    SLICE_X8Y39.CIN      net (fanout=1)        0.003   npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<3>
-    SLICE_X8Y39.COUT     Tbyp                  0.093   npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<7>
-                                                       npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<7>
-    SLICE_X8Y40.CIN      net (fanout=1)        0.082   npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<7>
-    SLICE_X8Y40.COUT     Tbyp                  0.093   npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<11>
-                                                       npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<11>
-    SLICE_X8Y41.CIN      net (fanout=1)        0.003   npu/Madd_accum[63]_bb[7]_add_68_OUT_cy<11>
-    SLICE_X8Y41.DMUX     Tcind                 0.320   npu/array_inst/GEN_ROW[0].GEN_COL[0].pe_inst/avo
-                                                       npu/Madd_accum[63]_bb[7]_add_68_OUT_xor<15>
-    SLICE_X5Y39.C5       net (fanout=27)       1.248   npu/Sh351
-    SLICE_X5Y39.C        Tilo                  0.259   npu/state_wrdata<6>
-                                                       npu/Sh3641
-    SLICE_X6Y39.CX       net (fanout=7)        0.743   npu/Sh364
-    SLICE_X6Y39.CMUX     Tcxc                  0.192   npu/state_wrdata<1>
-                                                       npu/Mmux_GND_19_o_accum[63]_mux_77_OUT124_SW10
-    SLICE_X5Y38.A2       net (fanout=1)        1.561   N180
-    SLICE_X5Y38.A        Tilo                  0.259   npu/Sh365
-                                                       npu/state_wrdata<1>2
-    SLICE_X5Y38.B6       net (fanout=1)        0.143   npu/state_wrdata<1>1
-    SLICE_X5Y38.B        Tilo                  0.259   npu/Sh365
-                                                       npu/state_wrdata<1>3
-    RAMB16_X0Y20.DIA1    net (fanout=2)        0.818   npu/wrdata<1>
+    DSP48_X0Y15.P13      Tdspcko_P_PREG        1.332   npu/array_inst/GEN_ROW[2].GEN_COL[0].pe_inst/Mmac_product
+                                                       npu/array_inst/GEN_ROW[2].GEN_COL[0].pe_inst/Mmac_product
+    SLICE_X9Y31.B2       net (fanout=1)        3.416   npu/Sh381
+    SLICE_X9Y31.B        Tilo                  0.259   npu/w_first<7>
+                                                       npu/Sh17414
+    SLICE_X9Y31.A5       net (fanout=1)        0.230   npu/Sh17414
+    SLICE_X9Y31.A        Tilo                  0.259   npu/w_first<7>
+                                                       npu/Sh17415
+    SLICE_X10Y21.B3      net (fanout=1)        2.274   npu/Sh1741
+    SLICE_X10Y21.DMUX    Topbd                 0.644   npu/Sh1999
+                                                       npu/Madd_accum[255]_bb[7]_add_140_OUT_lut<13>
+                                                       npu/Madd_accum[255]_bb[7]_add_140_OUT_xor<15>
+    SLICE_X13Y21.A4      net (fanout=14)       0.778   npu/Sh1999
+    SLICE_X13Y21.A       Tilo                  0.259   npu/Sh2013
+                                                       npu/Sh20141
+    SLICE_X12Y22.B3      net (fanout=2)        0.609   npu/Sh2014
+    SLICE_X12Y22.B       Tilo                  0.254   npu/wrdata<0>
+                                                       npu/state_wrdata<0>2
+    SLICE_X12Y22.D1      net (fanout=7)        0.613   npu/state_wrdata<0>2
+    SLICE_X12Y22.D       Tilo                  0.254   npu/wrdata<0>
+                                                       npu/state_wrdata<0>4
+    RAMB16_X0Y20.DIA0    net (fanout=2)        2.652   npu/wrdata<0>
     RAMB16_X0Y20.CLKA    Trdck_DIA             0.300   npu/mem1/Mram_mem1
                                                        npu/mem1/Mram_mem1
     -------------------------------------------------  ---------------------------
-    Total                                     12.080ns (3.460ns logic, 8.620ns route)
-                                                       (28.6% logic, 71.4% route)
+    Total                                     14.133ns (3.561ns logic, 10.572ns route)
+                                                       (25.2% logic, 74.8% route)
+
+--------------------------------------------------------------------------------
+
+Paths for end point npu/mem1/Mram_mem1 (RAMB16_X0Y20.DIA1), 209260 paths
+--------------------------------------------------------------------------------
+Slack (setup path):     5.667ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               npu/array_inst/GEN_ROW[2].GEN_COL[0].pe_inst/Mmac_product (DSP)
+  Destination:          npu/mem1/Mram_mem1 (RAM)
+  Requirement:          20.000ns
+  Data Path Delay:      14.210ns (Levels of Logic = 6)
+  Clock Path Skew:      -0.088ns (0.634 - 0.722)
+  Source Clock:         clk_IBUF_BUFG rising at 0.000ns
+  Destination Clock:    clk_IBUF_BUFG rising at 20.000ns
+  Clock Uncertainty:    0.035ns
+
+  Clock Uncertainty:          0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter (TSJ):  0.070ns
+    Total Input Jitter (TIJ):   0.000ns
+    Discrete Jitter (DJ):       0.000ns
+    Phase Error (PE):           0.000ns
+
+  Maximum Data Path at Slow Process Corner: npu/array_inst/GEN_ROW[2].GEN_COL[0].pe_inst/Mmac_product to npu/mem1/Mram_mem1
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    DSP48_X0Y15.P13      Tdspcko_P_PREG        1.332   npu/array_inst/GEN_ROW[2].GEN_COL[0].pe_inst/Mmac_product
+                                                       npu/array_inst/GEN_ROW[2].GEN_COL[0].pe_inst/Mmac_product
+    SLICE_X9Y31.B2       net (fanout=1)        3.416   npu/Sh381
+    SLICE_X9Y31.B        Tilo                  0.259   npu/w_first<7>
+                                                       npu/Sh17414
+    SLICE_X9Y31.A5       net (fanout=1)        0.230   npu/Sh17414
+    SLICE_X9Y31.A        Tilo                  0.259   npu/w_first<7>
+                                                       npu/Sh17415
+    SLICE_X10Y21.B3      net (fanout=1)        2.274   npu/Sh1741
+    SLICE_X10Y21.DMUX    Topbd                 0.644   npu/Sh1999
+                                                       npu/Madd_accum[255]_bb[7]_add_140_OUT_lut<13>
+                                                       npu/Madd_accum[255]_bb[7]_add_140_OUT_xor<15>
+    SLICE_X13Y21.B4      net (fanout=14)       0.832   npu/Sh1999
+    SLICE_X13Y21.B       Tilo                  0.259   npu/Sh2013
+                                                       npu/Sh20131
+    SLICE_X12Y22.B4      net (fanout=2)        0.704   npu/Sh2013
+    SLICE_X12Y22.B       Tilo                  0.254   npu/wrdata<0>
+                                                       npu/state_wrdata<0>2
+    SLICE_X8Y25.C3       net (fanout=7)        1.308   npu/state_wrdata<0>2
+    SLICE_X8Y25.C        Tilo                  0.255   N188
+                                                       npu/state_wrdata<1>3
+    RAMB16_X0Y20.DIA1    net (fanout=2)        1.884   npu/wrdata<1>
+    RAMB16_X0Y20.CLKA    Trdck_DIA             0.300   npu/mem1/Mram_mem1
+                                                       npu/mem1/Mram_mem1
+    -------------------------------------------------  ---------------------------
+    Total                                     14.210ns (3.562ns logic, 10.648ns route)
+                                                       (25.1% logic, 74.9% route)
+
+--------------------------------------------------------------------------------
+Slack (setup path):     5.716ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               npu/array_inst/GEN_ROW[2].GEN_COL[0].pe_inst/Mmac_product (DSP)
+  Destination:          npu/mem1/Mram_mem1 (RAM)
+  Requirement:          20.000ns
+  Data Path Delay:      14.161ns (Levels of Logic = 7)
+  Clock Path Skew:      -0.088ns (0.634 - 0.722)
+  Source Clock:         clk_IBUF_BUFG rising at 0.000ns
+  Destination Clock:    clk_IBUF_BUFG rising at 20.000ns
+  Clock Uncertainty:    0.035ns
+
+  Clock Uncertainty:          0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter (TSJ):  0.070ns
+    Total Input Jitter (TIJ):   0.000ns
+    Discrete Jitter (DJ):       0.000ns
+    Phase Error (PE):           0.000ns
+
+  Maximum Data Path at Slow Process Corner: npu/array_inst/GEN_ROW[2].GEN_COL[0].pe_inst/Mmac_product to npu/mem1/Mram_mem1
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    DSP48_X0Y15.P8       Tdspcko_P_PREG        1.332   npu/array_inst/GEN_ROW[2].GEN_COL[0].pe_inst/Mmac_product
+                                                       npu/array_inst/GEN_ROW[2].GEN_COL[0].pe_inst/Mmac_product
+    SLICE_X6Y27.B3       net (fanout=1)        3.679   npu/Sh376
+    SLICE_X6Y27.B        Tilo                  0.235   npu/Sh17362
+                                                       npu/Sh17364
+    SLICE_X6Y27.A5       net (fanout=1)        0.196   npu/Sh17364
+    SLICE_X6Y27.A        Tilo                  0.235   npu/Sh17362
+                                                       npu/Sh17365
+    SLICE_X10Y20.A2      net (fanout=1)        1.677   npu/Sh1736
+    SLICE_X10Y20.CMUX    Topac                 0.636   npu/Madd_accum[255]_bb[7]_add_140_OUT_cy<11>
+                                                       npu/Madd_accum[255]_bb[7]_add_140_OUT_lut<8>
+                                                       npu/Madd_accum[255]_bb[7]_add_140_OUT_cy<11>
+    SLICE_X13Y22.B1      net (fanout=4)        1.229   npu/accum[255]_bb[7]_add_140_OUT<10>
+    SLICE_X13Y22.B       Tilo                  0.259   N176
+                                                       npu/Mmux_GND_19_o_accum[255]_mux_149_OUT124_SW0_SW0
+    SLICE_X13Y22.A5      net (fanout=1)        0.230   N176
+    SLICE_X13Y22.A       Tilo                  0.259   N176
+                                                       npu/Mmux_GND_19_o_accum[255]_mux_149_OUT124_SW0
+    SLICE_X12Y22.C3      net (fanout=1)        0.378   N163
+    SLICE_X12Y22.C       Tilo                  0.255   npu/wrdata<0>
+                                                       npu/Mmux_GND_19_o_accum[255]_mux_149_OUT124
+    SLICE_X8Y25.C6       net (fanout=7)        1.122   npu/Mmux_GND_19_o_accum[255]_mux_149_OUT12
+    SLICE_X8Y25.C        Tilo                  0.255   N188
+                                                       npu/state_wrdata<1>3
+    RAMB16_X0Y20.DIA1    net (fanout=2)        1.884   npu/wrdata<1>
+    RAMB16_X0Y20.CLKA    Trdck_DIA             0.300   npu/mem1/Mram_mem1
+                                                       npu/mem1/Mram_mem1
+    -------------------------------------------------  ---------------------------
+    Total                                     14.161ns (3.766ns logic, 10.395ns route)
+                                                       (26.6% logic, 73.4% route)
+
+--------------------------------------------------------------------------------
+Slack (setup path):     5.768ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               npu/array_inst/GEN_ROW[2].GEN_COL[0].pe_inst/Mmac_product (DSP)
+  Destination:          npu/mem1/Mram_mem1 (RAM)
+  Requirement:          20.000ns
+  Data Path Delay:      14.109ns (Levels of Logic = 6)
+  Clock Path Skew:      -0.088ns (0.634 - 0.722)
+  Source Clock:         clk_IBUF_BUFG rising at 0.000ns
+  Destination Clock:    clk_IBUF_BUFG rising at 20.000ns
+  Clock Uncertainty:    0.035ns
+
+  Clock Uncertainty:          0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter (TSJ):  0.070ns
+    Total Input Jitter (TIJ):   0.000ns
+    Discrete Jitter (DJ):       0.000ns
+    Phase Error (PE):           0.000ns
+
+  Maximum Data Path at Slow Process Corner: npu/array_inst/GEN_ROW[2].GEN_COL[0].pe_inst/Mmac_product to npu/mem1/Mram_mem1
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    DSP48_X0Y15.P13      Tdspcko_P_PREG        1.332   npu/array_inst/GEN_ROW[2].GEN_COL[0].pe_inst/Mmac_product
+                                                       npu/array_inst/GEN_ROW[2].GEN_COL[0].pe_inst/Mmac_product
+    SLICE_X9Y31.B2       net (fanout=1)        3.416   npu/Sh381
+    SLICE_X9Y31.B        Tilo                  0.259   npu/w_first<7>
+                                                       npu/Sh17414
+    SLICE_X9Y31.A5       net (fanout=1)        0.230   npu/Sh17414
+    SLICE_X9Y31.A        Tilo                  0.259   npu/w_first<7>
+                                                       npu/Sh17415
+    SLICE_X10Y21.B3      net (fanout=1)        2.274   npu/Sh1741
+    SLICE_X10Y21.DMUX    Topbd                 0.644   npu/Sh1999
+                                                       npu/Madd_accum[255]_bb[7]_add_140_OUT_lut<13>
+                                                       npu/Madd_accum[255]_bb[7]_add_140_OUT_xor<15>
+    SLICE_X13Y20.A1      net (fanout=14)       1.077   npu/Sh1999
+    SLICE_X13Y20.A       Tilo                  0.259   npu/state_wrdata<0>
+                                                       npu/state_wrdata<0>2_SW0
+    SLICE_X12Y22.B6      net (fanout=1)        0.358   N49
+    SLICE_X12Y22.B       Tilo                  0.254   npu/wrdata<0>
+                                                       npu/state_wrdata<0>2
+    SLICE_X8Y25.C3       net (fanout=7)        1.308   npu/state_wrdata<0>2
+    SLICE_X8Y25.C        Tilo                  0.255   N188
+                                                       npu/state_wrdata<1>3
+    RAMB16_X0Y20.DIA1    net (fanout=2)        1.884   npu/wrdata<1>
+    RAMB16_X0Y20.CLKA    Trdck_DIA             0.300   npu/mem1/Mram_mem1
+                                                       npu/mem1/Mram_mem1
+    -------------------------------------------------  ---------------------------
+    Total                                     14.109ns (3.562ns logic, 10.547ns route)
+                                                       (25.2% logic, 74.8% route)
+
+--------------------------------------------------------------------------------
+
+Paths for end point npu/mem1/Mram_mem2 (RAMB16_X0Y18.DIA0), 210904 paths
+--------------------------------------------------------------------------------
+Slack (setup path):     5.898ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               npu/array_inst/GEN_ROW[2].GEN_COL[0].pe_inst/Mmac_product (DSP)
+  Destination:          npu/mem1/Mram_mem2 (RAM)
+  Requirement:          20.000ns
+  Data Path Delay:      13.982ns (Levels of Logic = 6)
+  Clock Path Skew:      -0.085ns (0.637 - 0.722)
+  Source Clock:         clk_IBUF_BUFG rising at 0.000ns
+  Destination Clock:    clk_IBUF_BUFG rising at 20.000ns
+  Clock Uncertainty:    0.035ns
+
+  Clock Uncertainty:          0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter (TSJ):  0.070ns
+    Total Input Jitter (TIJ):   0.000ns
+    Discrete Jitter (DJ):       0.000ns
+    Phase Error (PE):           0.000ns
+
+  Maximum Data Path at Slow Process Corner: npu/array_inst/GEN_ROW[2].GEN_COL[0].pe_inst/Mmac_product to npu/mem1/Mram_mem2
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    DSP48_X0Y15.P13      Tdspcko_P_PREG        1.332   npu/array_inst/GEN_ROW[2].GEN_COL[0].pe_inst/Mmac_product
+                                                       npu/array_inst/GEN_ROW[2].GEN_COL[0].pe_inst/Mmac_product
+    SLICE_X9Y31.B2       net (fanout=1)        3.416   npu/Sh381
+    SLICE_X9Y31.B        Tilo                  0.259   npu/w_first<7>
+                                                       npu/Sh17414
+    SLICE_X9Y31.A5       net (fanout=1)        0.230   npu/Sh17414
+    SLICE_X9Y31.A        Tilo                  0.259   npu/w_first<7>
+                                                       npu/Sh17415
+    SLICE_X10Y21.B3      net (fanout=1)        2.274   npu/Sh1741
+    SLICE_X10Y21.DMUX    Topbd                 0.644   npu/Sh1999
+                                                       npu/Madd_accum[255]_bb[7]_add_140_OUT_lut<13>
+                                                       npu/Madd_accum[255]_bb[7]_add_140_OUT_xor<15>
+    SLICE_X13Y21.B4      net (fanout=14)       0.832   npu/Sh1999
+    SLICE_X13Y21.B       Tilo                  0.259   npu/Sh2013
+                                                       npu/Sh20131
+    SLICE_X12Y22.B4      net (fanout=2)        0.704   npu/Sh2013
+    SLICE_X12Y22.B       Tilo                  0.254   npu/wrdata<0>
+                                                       npu/state_wrdata<0>2
+    SLICE_X8Y24.B1       net (fanout=7)        1.410   npu/state_wrdata<0>2
+    SLICE_X8Y24.B        Tilo                  0.254   N186
+                                                       npu/state_wrdata<2>3
+    RAMB16_X0Y18.DIA0    net (fanout=2)        1.555   npu/wrdata<2>
+    RAMB16_X0Y18.CLKA    Trdck_DIA             0.300   npu/mem1/Mram_mem2
+                                                       npu/mem1/Mram_mem2
+    -------------------------------------------------  ---------------------------
+    Total                                     13.982ns (3.561ns logic, 10.421ns route)
+                                                       (25.5% logic, 74.5% route)
+
+--------------------------------------------------------------------------------
+Slack (setup path):     5.964ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               npu/array_inst/GEN_ROW[2].GEN_COL[0].pe_inst/Mmac_product (DSP)
+  Destination:          npu/mem1/Mram_mem2 (RAM)
+  Requirement:          20.000ns
+  Data Path Delay:      13.916ns (Levels of Logic = 7)
+  Clock Path Skew:      -0.085ns (0.637 - 0.722)
+  Source Clock:         clk_IBUF_BUFG rising at 0.000ns
+  Destination Clock:    clk_IBUF_BUFG rising at 20.000ns
+  Clock Uncertainty:    0.035ns
+
+  Clock Uncertainty:          0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter (TSJ):  0.070ns
+    Total Input Jitter (TIJ):   0.000ns
+    Discrete Jitter (DJ):       0.000ns
+    Phase Error (PE):           0.000ns
+
+  Maximum Data Path at Slow Process Corner: npu/array_inst/GEN_ROW[2].GEN_COL[0].pe_inst/Mmac_product to npu/mem1/Mram_mem2
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    DSP48_X0Y15.P8       Tdspcko_P_PREG        1.332   npu/array_inst/GEN_ROW[2].GEN_COL[0].pe_inst/Mmac_product
+                                                       npu/array_inst/GEN_ROW[2].GEN_COL[0].pe_inst/Mmac_product
+    SLICE_X6Y27.B3       net (fanout=1)        3.679   npu/Sh376
+    SLICE_X6Y27.B        Tilo                  0.235   npu/Sh17362
+                                                       npu/Sh17364
+    SLICE_X6Y27.A5       net (fanout=1)        0.196   npu/Sh17364
+    SLICE_X6Y27.A        Tilo                  0.235   npu/Sh17362
+                                                       npu/Sh17365
+    SLICE_X10Y20.A2      net (fanout=1)        1.677   npu/Sh1736
+    SLICE_X10Y20.CMUX    Topac                 0.636   npu/Madd_accum[255]_bb[7]_add_140_OUT_cy<11>
+                                                       npu/Madd_accum[255]_bb[7]_add_140_OUT_lut<8>
+                                                       npu/Madd_accum[255]_bb[7]_add_140_OUT_cy<11>
+    SLICE_X13Y22.B1      net (fanout=4)        1.229   npu/accum[255]_bb[7]_add_140_OUT<10>
+    SLICE_X13Y22.B       Tilo                  0.259   N176
+                                                       npu/Mmux_GND_19_o_accum[255]_mux_149_OUT124_SW0_SW0
+    SLICE_X13Y22.A5      net (fanout=1)        0.230   N176
+    SLICE_X13Y22.A       Tilo                  0.259   N176
+                                                       npu/Mmux_GND_19_o_accum[255]_mux_149_OUT124_SW0
+    SLICE_X12Y22.C3      net (fanout=1)        0.378   N163
+    SLICE_X12Y22.C       Tilo                  0.255   npu/wrdata<0>
+                                                       npu/Mmux_GND_19_o_accum[255]_mux_149_OUT124
+    SLICE_X8Y24.B3       net (fanout=7)        1.207   npu/Mmux_GND_19_o_accum[255]_mux_149_OUT12
+    SLICE_X8Y24.B        Tilo                  0.254   N186
+                                                       npu/state_wrdata<2>3
+    RAMB16_X0Y18.DIA0    net (fanout=2)        1.555   npu/wrdata<2>
+    RAMB16_X0Y18.CLKA    Trdck_DIA             0.300   npu/mem1/Mram_mem2
+                                                       npu/mem1/Mram_mem2
+    -------------------------------------------------  ---------------------------
+    Total                                     13.916ns (3.765ns logic, 10.151ns route)
+                                                       (27.1% logic, 72.9% route)
+
+--------------------------------------------------------------------------------
+Slack (setup path):     5.999ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               npu/array_inst/GEN_ROW[2].GEN_COL[0].pe_inst/Mmac_product (DSP)
+  Destination:          npu/mem1/Mram_mem2 (RAM)
+  Requirement:          20.000ns
+  Data Path Delay:      13.881ns (Levels of Logic = 6)
+  Clock Path Skew:      -0.085ns (0.637 - 0.722)
+  Source Clock:         clk_IBUF_BUFG rising at 0.000ns
+  Destination Clock:    clk_IBUF_BUFG rising at 20.000ns
+  Clock Uncertainty:    0.035ns
+
+  Clock Uncertainty:          0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter (TSJ):  0.070ns
+    Total Input Jitter (TIJ):   0.000ns
+    Discrete Jitter (DJ):       0.000ns
+    Phase Error (PE):           0.000ns
+
+  Maximum Data Path at Slow Process Corner: npu/array_inst/GEN_ROW[2].GEN_COL[0].pe_inst/Mmac_product to npu/mem1/Mram_mem2
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    DSP48_X0Y15.P13      Tdspcko_P_PREG        1.332   npu/array_inst/GEN_ROW[2].GEN_COL[0].pe_inst/Mmac_product
+                                                       npu/array_inst/GEN_ROW[2].GEN_COL[0].pe_inst/Mmac_product
+    SLICE_X9Y31.B2       net (fanout=1)        3.416   npu/Sh381
+    SLICE_X9Y31.B        Tilo                  0.259   npu/w_first<7>
+                                                       npu/Sh17414
+    SLICE_X9Y31.A5       net (fanout=1)        0.230   npu/Sh17414
+    SLICE_X9Y31.A        Tilo                  0.259   npu/w_first<7>
+                                                       npu/Sh17415
+    SLICE_X10Y21.B3      net (fanout=1)        2.274   npu/Sh1741
+    SLICE_X10Y21.DMUX    Topbd                 0.644   npu/Sh1999
+                                                       npu/Madd_accum[255]_bb[7]_add_140_OUT_lut<13>
+                                                       npu/Madd_accum[255]_bb[7]_add_140_OUT_xor<15>
+    SLICE_X13Y20.A1      net (fanout=14)       1.077   npu/Sh1999
+    SLICE_X13Y20.A       Tilo                  0.259   npu/state_wrdata<0>
+                                                       npu/state_wrdata<0>2_SW0
+    SLICE_X12Y22.B6      net (fanout=1)        0.358   N49
+    SLICE_X12Y22.B       Tilo                  0.254   npu/wrdata<0>
+                                                       npu/state_wrdata<0>2
+    SLICE_X8Y24.B1       net (fanout=7)        1.410   npu/state_wrdata<0>2
+    SLICE_X8Y24.B        Tilo                  0.254   N186
+                                                       npu/state_wrdata<2>3
+    RAMB16_X0Y18.DIA0    net (fanout=2)        1.555   npu/wrdata<2>
+    RAMB16_X0Y18.CLKA    Trdck_DIA             0.300   npu/mem1/Mram_mem2
+                                                       npu/mem1/Mram_mem2
+    -------------------------------------------------  ---------------------------
+    Total                                     13.881ns (3.561ns logic, 10.320ns route)
+                                                       (25.7% logic, 74.3% route)
 
 --------------------------------------------------------------------------------
 
 Hold Paths: TS_sys_clk = PERIOD TIMEGRP "sys_clk" 20 ns HIGH 50%;
 --------------------------------------------------------------------------------
 
-Paths for end point npu/Mram_weights (RAMB8_X0Y23.DIADI15), 1 path
+Paths for end point npu/array_inst/GEN_ROW[1].GEN_COL[0].pe_inst/Mmac_product (DSP48_X0Y7.A5), 1 path
 --------------------------------------------------------------------------------
-Slack (hold path):      0.310ns (requirement - (clock path skew + uncertainty - data path))
-  Source:               ram/rdata_15 (FF)
-  Destination:          npu/Mram_weights (RAM)
+Slack (hold path):      0.327ns (requirement - (clock path skew + uncertainty - data path))
+  Source:               npu/w_first_5 (FF)
+  Destination:          npu/array_inst/GEN_ROW[1].GEN_COL[0].pe_inst/Mmac_product (DSP)
   Requirement:          0.000ns
-  Data Path Delay:      0.313ns (Levels of Logic = 0)
-  Clock Path Skew:      0.003ns (0.121 - 0.118)
+  Data Path Delay:      0.338ns (Levels of Logic = 0)
+  Clock Path Skew:      0.011ns (0.113 - 0.102)
   Source Clock:         clk_IBUF_BUFG rising at 20.000ns
   Destination Clock:    clk_IBUF_BUFG rising at 20.000ns
   Clock Uncertainty:    0.000ns
 
-  Minimum Data Path at Fast Process Corner: ram/rdata_15 to npu/Mram_weights
+  Minimum Data Path at Fast Process Corner: npu/w_first_5 to npu/array_inst/GEN_ROW[1].GEN_COL[0].pe_inst/Mmac_product
     Location             Delay type         Delay(ns)  Physical Resource
                                                        Logical Resource(s)
     -------------------------------------------------  -------------------
-    SLICE_X1Y46.DQ       Tcko                  0.198   ram/rdata<15>
-                                                       ram/rdata_15
-    RAMB8_X0Y23.DIADI15  net (fanout=2)        0.168   ram/rdata<15>
-    RAMB8_X0Y23.CLKAWRCLKTrckd_DIA   (-Th)     0.053   npu/Mram_weights
-                                                       npu/Mram_weights
+    SLICE_X9Y31.BQ       Tcko                  0.198   npu/w_first<7>
+                                                       npu/w_first_5
+    DSP48_X0Y7.A5        net (fanout=2)        0.177   npu/w_first<5>
+    DSP48_X0Y7.CLK       Tdspckd_A_A1REG(-Th)     0.037   npu/array_inst/GEN_ROW[1].GEN_COL[0].pe_inst/Mmac_product
+                                                       npu/array_inst/GEN_ROW[1].GEN_COL[0].pe_inst/Mmac_product
     -------------------------------------------------  ---------------------------
-    Total                                      0.313ns (0.145ns logic, 0.168ns route)
-                                                       (46.3% logic, 53.7% route)
+    Total                                      0.338ns (0.161ns logic, 0.177ns route)
+                                                       (47.6% logic, 52.4% route)
 
 --------------------------------------------------------------------------------
 
-Paths for end point npu/Mram_weights1 (RAMB8_X0Y22.DIADI9), 1 path
+Paths for end point npu/array_inst/GEN_ROW[2].GEN_COL[3].pe_inst/Mmac_product (DSP48_X0Y6.A1), 1 path
 --------------------------------------------------------------------------------
-Slack (hold path):      0.341ns (requirement - (clock path skew + uncertainty - data path))
-  Source:               ram/rdata_9 (FF)
-  Destination:          npu/Mram_weights1 (RAM)
+Slack (hold path):      0.327ns (requirement - (clock path skew + uncertainty - data path))
+  Source:               npu/array_inst/GEN_ROW[0].GEN_COL[3].pe_inst/wo_1 (FF)
+  Destination:          npu/array_inst/GEN_ROW[2].GEN_COL[3].pe_inst/Mmac_product (DSP)
   Requirement:          0.000ns
-  Data Path Delay:      0.346ns (Levels of Logic = 0)
-  Clock Path Skew:      0.005ns (0.120 - 0.115)
+  Data Path Delay:      0.338ns (Levels of Logic = 0)
+  Clock Path Skew:      0.011ns (0.105 - 0.094)
   Source Clock:         clk_IBUF_BUFG rising at 20.000ns
   Destination Clock:    clk_IBUF_BUFG rising at 20.000ns
   Clock Uncertainty:    0.000ns
 
-  Minimum Data Path at Fast Process Corner: ram/rdata_9 to npu/Mram_weights1
+  Minimum Data Path at Fast Process Corner: npu/array_inst/GEN_ROW[0].GEN_COL[3].pe_inst/wo_1 to npu/array_inst/GEN_ROW[2].GEN_COL[3].pe_inst/Mmac_product
     Location             Delay type         Delay(ns)  Physical Resource
                                                        Logical Resource(s)
     -------------------------------------------------  -------------------
-    SLICE_X0Y44.BQ       Tcko                  0.234   ram/rdata<11>
-                                                       ram/rdata_9
-    RAMB8_X0Y22.DIADI9   net (fanout=2)        0.165   ram/rdata<9>
-    RAMB8_X0Y22.CLKAWRCLKTrckd_DIA   (-Th)     0.053   npu/Mram_weights1
-                                                       npu/Mram_weights1
+    SLICE_X9Y26.BQ       Tcko                  0.198   npu/array_inst/GEN_ROW[0].GEN_COL[3].pe_inst/wo<3>
+                                                       npu/array_inst/GEN_ROW[0].GEN_COL[3].pe_inst/wo_1
+    DSP48_X0Y6.A1        net (fanout=2)        0.177   npu/array_inst/GEN_ROW[0].GEN_COL[3].pe_inst/wo<1>
+    DSP48_X0Y6.CLK       Tdspckd_A_A1REG(-Th)     0.037   npu/array_inst/GEN_ROW[2].GEN_COL[3].pe_inst/Mmac_product
+                                                       npu/array_inst/GEN_ROW[2].GEN_COL[3].pe_inst/Mmac_product
     -------------------------------------------------  ---------------------------
-    Total                                      0.346ns (0.181ns logic, 0.165ns route)
-                                                       (52.3% logic, 47.7% route)
+    Total                                      0.338ns (0.161ns logic, 0.177ns route)
+                                                       (47.6% logic, 52.4% route)
 
 --------------------------------------------------------------------------------
 
-Paths for end point npu/Mram_weights1 (RAMB8_X0Y22.DIADI10), 1 path
+Paths for end point npu/array_inst/GEN_ROW[2].GEN_COL[3].pe_inst/Mmac_product (DSP48_X0Y6.A2), 1 path
 --------------------------------------------------------------------------------
-Slack (hold path):      0.342ns (requirement - (clock path skew + uncertainty - data path))
-  Source:               ram/rdata_10 (FF)
-  Destination:          npu/Mram_weights1 (RAM)
+Slack (hold path):      0.327ns (requirement - (clock path skew + uncertainty - data path))
+  Source:               npu/array_inst/GEN_ROW[0].GEN_COL[3].pe_inst/wo_2 (FF)
+  Destination:          npu/array_inst/GEN_ROW[2].GEN_COL[3].pe_inst/Mmac_product (DSP)
   Requirement:          0.000ns
-  Data Path Delay:      0.347ns (Levels of Logic = 0)
-  Clock Path Skew:      0.005ns (0.120 - 0.115)
+  Data Path Delay:      0.338ns (Levels of Logic = 0)
+  Clock Path Skew:      0.011ns (0.105 - 0.094)
   Source Clock:         clk_IBUF_BUFG rising at 20.000ns
   Destination Clock:    clk_IBUF_BUFG rising at 20.000ns
   Clock Uncertainty:    0.000ns
 
-  Minimum Data Path at Fast Process Corner: ram/rdata_10 to npu/Mram_weights1
+  Minimum Data Path at Fast Process Corner: npu/array_inst/GEN_ROW[0].GEN_COL[3].pe_inst/wo_2 to npu/array_inst/GEN_ROW[2].GEN_COL[3].pe_inst/Mmac_product
     Location             Delay type         Delay(ns)  Physical Resource
                                                        Logical Resource(s)
     -------------------------------------------------  -------------------
-    SLICE_X0Y44.CQ       Tcko                  0.234   ram/rdata<11>
-                                                       ram/rdata_10
-    RAMB8_X0Y22.DIADI10  net (fanout=2)        0.166   ram/rdata<10>
-    RAMB8_X0Y22.CLKAWRCLKTrckd_DIA   (-Th)     0.053   npu/Mram_weights1
-                                                       npu/Mram_weights1
+    SLICE_X9Y26.CQ       Tcko                  0.198   npu/array_inst/GEN_ROW[0].GEN_COL[3].pe_inst/wo<3>
+                                                       npu/array_inst/GEN_ROW[0].GEN_COL[3].pe_inst/wo_2
+    DSP48_X0Y6.A2        net (fanout=2)        0.177   npu/array_inst/GEN_ROW[0].GEN_COL[3].pe_inst/wo<2>
+    DSP48_X0Y6.CLK       Tdspckd_A_A1REG(-Th)     0.037   npu/array_inst/GEN_ROW[2].GEN_COL[3].pe_inst/Mmac_product
+                                                       npu/array_inst/GEN_ROW[2].GEN_COL[3].pe_inst/Mmac_product
     -------------------------------------------------  ---------------------------
-    Total                                      0.347ns (0.181ns logic, 0.166ns route)
-                                                       (52.2% logic, 47.8% route)
+    Total                                      0.338ns (0.161ns logic, 0.177ns route)
+                                                       (47.6% logic, 52.4% route)
 
 --------------------------------------------------------------------------------
 
@@ -727,25 +579,25 @@ Component Switching Limit Checks: TS_sys_clk = PERIOD TIMEGRP "sys_clk" 20 ns HI
 Slack: 14.782ns (period - min period limit)
   Period: 20.000ns
   Min period limit: 5.218ns (191.644MHz) (Tdspper_BREG_PREG)
-  Physical resource: npu/array_inst/GEN_ROW[0].GEN_COL[1].pe_inst/Mmac_product/CLK
-  Logical resource: npu/array_inst/GEN_ROW[0].GEN_COL[1].pe_inst/Mmac_product/CLK
-  Location pin: DSP48_X0Y8.CLK
+  Physical resource: npu/array_inst/GEN_ROW[0].GEN_COL[2].pe_inst/Mmac_product/CLK
+  Logical resource: npu/array_inst/GEN_ROW[0].GEN_COL[2].pe_inst/Mmac_product/CLK
+  Location pin: DSP48_X0Y13.CLK
+  Clock network: clk_IBUF_BUFG
+--------------------------------------------------------------------------------
+Slack: 14.782ns (period - min period limit)
+  Period: 20.000ns
+  Min period limit: 5.218ns (191.644MHz) (Tdspper_BREG_PREG)
+  Physical resource: npu/array_inst/GEN_ROW[0].GEN_COL[3].pe_inst/Mmac_product/CLK
+  Logical resource: npu/array_inst/GEN_ROW[0].GEN_COL[3].pe_inst/Mmac_product/CLK
+  Location pin: DSP48_X0Y14.CLK
   Clock network: clk_IBUF_BUFG
 --------------------------------------------------------------------------------
 Slack: 15.148ns (period - min period limit)
   Period: 20.000ns
   Min period limit: 4.852ns (206.101MHz) (Tdspper_AREG_PREG)
-  Physical resource: npu/array_inst/GEN_ROW[1].GEN_COL[0].pe_inst/Mmac_product/CLK
-  Logical resource: npu/array_inst/GEN_ROW[1].GEN_COL[0].pe_inst/Mmac_product/CLK
+  Physical resource: npu/array_inst/GEN_ROW[0].GEN_COL[0].pe_inst/Mmac_product/CLK
+  Logical resource: npu/array_inst/GEN_ROW[0].GEN_COL[0].pe_inst/Mmac_product/CLK
   Location pin: DSP48_X0Y11.CLK
-  Clock network: clk_IBUF_BUFG
---------------------------------------------------------------------------------
-Slack: 15.148ns (period - min period limit)
-  Period: 20.000ns
-  Min period limit: 4.852ns (206.101MHz) (Tdspper_AREG_PREG)
-  Physical resource: npu/array_inst/GEN_ROW[1].GEN_COL[1].pe_inst/Mmac_product/CLK
-  Logical resource: npu/array_inst/GEN_ROW[1].GEN_COL[1].pe_inst/Mmac_product/CLK
-  Location pin: DSP48_X0Y10.CLK
   Clock network: clk_IBUF_BUFG
 --------------------------------------------------------------------------------
 
@@ -762,7 +614,7 @@ Clock to Setup on destination clock clk
                | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
 Source Clock   |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
 ---------------+---------+---------+---------+---------+
-clk            |   12.681|         |         |         |
+clk            |   14.405|         |         |         |
 ---------------+---------+---------+---------+---------+
 
 
@@ -771,23 +623,23 @@ Timing summary:
 
 Timing errors: 0  Score: 0  (Setup/Max: 0, Hold: 0)
 
-Constraints cover 3160750 paths, 0 nets, and 5204 connections
+Constraints cover 3694988 paths, 0 nets, and 6926 connections
 
 Design statistics:
-   Minimum period:  12.681ns{1}   (Maximum frequency:  78.858MHz)
+   Minimum period:  14.405ns{1}   (Maximum frequency:  69.420MHz)
 
 
 ------------------------------------Footnotes-----------------------------------
 1)  The minimum period statistic assumes all single cycle delays.
 
-Analysis completed Sun Nov 29 18:28:51 2026 
+Analysis completed Fri Dec 04 23:21:52 2026 
 --------------------------------------------------------------------------------
 
 Trace Settings:
 -------------------------
 Trace Settings 
 
-Peak Memory Usage: 4607 MB
+Peak Memory Usage: 4608 MB
 
 
 
